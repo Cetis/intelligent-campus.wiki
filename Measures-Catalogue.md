@@ -1,15 +1,18 @@
 ## Table of Contents
 *	1.0	[Measures Matrix](./Measures-Catalogue.md#matrix)
 *	2.0	[List of Measures](./Measures-Catalogue.md#list)
-	*	 2.1 [Measure 1](./Measures-Catalogue.md)
+	*	 2.1 [Structured Feedback](./Measures-Catalogue.md)
 
 
 <a name="matrix"></a>
-## 1.0 matrix
+## 1.0 Matrix of Measures and Usecases
 
 
 <a name="list"></a>
 ## 2.0 List of Measures
+
+<a name="structuredfeedback"></a>
+## 2.1 Structured Feedback
 
 <table>
 <tr><th align="left">Measure</th><td>Unstructured Feedback</td></tr>
