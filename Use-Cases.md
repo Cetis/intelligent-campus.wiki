@@ -3,9 +3,9 @@
 
 
 <a name="list"></a>
-## 1.0 List of Measures
+## 1.0 Breakdown of Use Cases
 
-## 3.0 Blank Template
+## 2.0 Blank Template
 
 <table>
 <tr><th align="left"></th><td> </td></tr>
