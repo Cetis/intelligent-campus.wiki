@@ -1,5 +1,5 @@
 ## Table of Contents
-*	1.0	[Alogprithms Matrix](./Measures-Catalogue#matrix)
+*	1.0	[Algorithm Matrix](./Measures-Catalogue#matrix)
 *	2.0	[List of Algorithms ](./Measures-Catalogue#list)
 
 
