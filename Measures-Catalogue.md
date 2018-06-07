@@ -12,77 +12,41 @@
 ## 2.0 List of Measures
 
 <table>
-	<tr>
-		<td colspan="2" rowspan="1">
-			Unstructured Feedback
-			Unstructured text (or speech-to-text) captured from a range of methods.
-		</td>
-	</tr>
-	<tr>
-		<td colspan="1" rowspan="1">
-			Methods
-		</td>
-		<td colspan="1" rowspan="1">
-			Online form on kiosk
-			Online form on mobile
-			Online form on VLE or website
-			Microphone (connected to voice recognition software)
-			Passive&nbsp;social media harvesting
-		</td>
-	</tr>
-	<tr>
-		<td colspan="1" rowspan="1">
-			Context
-		</td>
-		<td colspan="1" rowspan="1">
-			Time
-			Location (if method has geo metadata)
-			Place (if locations are mapped)
-			Module (it time and place connected to timetable)
-			Student (if student ID is used to activate recording or is passively captured)
-			Student on Module Instance (if student and module both captured)
-			
-			Passive social media harvesting can make use of context data captured at source, as well as hashtags and QR codes.
-		</td>
-	</tr>
-	<tr>
-		<td colspan="1" rowspan="1">
-			Algorithms
-		</td>
-		<td colspan="1" rowspan="1">
-			Unstructured feedback analysis (e.g. Keatext https://www.keatext.ai/)
-			Sentiment analysis (e.g. e.g. Lexalytics: https://www.lexalytics.com/technology/sentiment)
-			Text mining
-		</td>
-	</tr>
-	<tr>
-		<td colspan="1" rowspan="1">
-			Privacy
-		</td>
-		<td colspan="1" rowspan="1">
-			Form-based capture requires explicit permission.
-			Mic-based capture has serious privacy issues.
-			Passive social media harvesting has serious privacy issues.
-		</td>
-	</tr>
-	<tr>
-		<td colspan="1" rowspan="1">
-			Activity Sources
-		</td>
-		<td colspan="1" rowspan="1">
-			VLE
-			CRM
-			Kiosk software
-			Mobile feedback apps
-			Social media sites
-		</td>
-	</tr>
-	<tr>
-		<td colspan="1" rowspan="1">
-			Notes
-		</td>
-		<td colspan="1" rowspan="1">
-			
-		</td>
-	</tr>
+<tr><th align="left">Measure</th><td>Unstructured Feedback</td></tr>
+<tr><th align="left">Description</th><td>Unstructured text (or speech-to-text) captured from a range of methods.</td></tr>
+<tr><th align="left">Methods</th><td>Online form on kiosk<br/>
+			Online form on mobile<br/>
+			Online form on VLE or website<br/>
+			Microphone (connected to voice recognition software)<br/>
+			Passive&nbsp;social media harvesting</td></tr>
+<tr><th align="left">Contexts</th><td>
+	                Time<br/>
+			Location (if method has geo metadata)<br/>
+			Place (if locations are mapped)<br/>
+			Module (it time and place connected to timetable)<br/>
+			Student (if student ID is used to activate recording or is passively captured)<br/>
+			Student on Module Instance (if student and module both captured)<br/>
+			Passive social media harvesting can make use of context data captured at source, as well as hashtags and QR codes. <br/>
+</td></tr>
+<tr><th align="left">Algorithms</th><td>
+Unstructured feedback analysis (e.g. Keatext https://www.keatext.ai/)<br/>
+			Sentiment analysis (e.g. e.g. Lexalytics: https://www.lexalytics.com/technology/sentiment)<br/>
+			Text mining<br/>              
+</td></tr>
 </table>
+
+
+## 3.0 Blank Template
+
+<table>
+<tr><th align="left">Measure</th><td> </td></tr>
+<tr><th align="left">Description</th><td> </td></tr>
+<tr><th align="left">Methods</th><td>
+<tr><th align="left">Contexts</th><td>
+	                
+</td></tr>
+<tr><th align="left">Algorithms</th><td>
+             
+</td></tr>
+</table>
+ 
