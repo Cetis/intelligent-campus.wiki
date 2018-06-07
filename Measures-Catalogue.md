@@ -1,7 +1,7 @@
 ## Table of Contents
-*	1.0	[Measures Matrix](./Measures-Catalogue.md#matrix)
-*	2.0	[List of Measures](./Measures-Catalogue.md#list)
-	*	 2.1 [Structured Feedback](./Measures-Catalogue.md)
+*	1.0	[Measures Matrix](./Measures-Catalogue#matrix)
+*	2.0	[List of Measures](./Measures-Catalogue#list)
+	*	 2.1 [Structured Feedback](./Measures-Catalogue)
 
 
 <a name="matrix"></a>
