@@ -15,7 +15,7 @@
 ## 3.0 Blank Template
 
 <table>
-<tr><th align="left">Algorithms-</th><td> </td></tr>
+<tr><th align="left">Algorithm</th><td> </td></tr>
 <tr><th align="left">Description</th><td> </td></tr>
 <tr><th align="left">Measures</th><td>
 <tr><th align="left">Examples</th><td>             
