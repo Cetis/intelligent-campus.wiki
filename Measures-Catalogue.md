@@ -15,8 +15,8 @@
 ## 2.1 Unstructured Feedback
 
 <table>
-<tr><th align="left">Measure</th><td>Unstructured Feedback</td></tr>
-<tr><th align="left">Description</th><td>Unstructured text (or speech-to-text) captured from a range of methods.</td></tr>
+Unstructured text (or speech-to-text) captured from a range of methods.
+
 <tr><th align="left">Methods</th><td>Online form on kiosk<br/>
 			Online form on mobile<br/>
 			Online form on VLE or website<br/>
@@ -57,8 +57,6 @@ Social media sites<br/>
 ## 3.0 Blank Template
 
 <table>
-<tr><th align="left">Measure</th><td> </td></tr>
-<tr><th align="left">Description</th><td> </td></tr>
 <tr><th align="left">Methods</th><td> </td>   </tr>
 <tr><th align="left">Contexts</th><td>  </td> </tr>
 <tr><th align="left">Algorithms</th><td> </td></tr>
