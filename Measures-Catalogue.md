@@ -1,7 +1,7 @@
 ## Table of Contents
 *	1.0	[Measures Matrix](./Measures-Catalogue#matrix)
 *	2.0	[List of Measures](./Measures-Catalogue#list)
-	*	 2.1 [Structured Feedback](./Measures-Catalogue#list)
+	*	 2.1 [Unstructured Feedback](./Measures-Catalogue#list)
 
 
 <a name="matrix"></a>
@@ -12,7 +12,7 @@
 ## 2.0 List of Measures
 
 <a name="structuredfeedback"></a>
-## 2.1 Structured Feedback
+## 2.1 Unstructured Feedback
 
 <table>
 <tr><th align="left">Measure</th><td>Unstructured Feedback</td></tr>
@@ -36,7 +36,22 @@ Unstructured feedback analysis (e.g. Keatext https://www.keatext.ai/)<br/>
 			Sentiment analysis (e.g. e.g. Lexalytics: https://www.lexalytics.com/technology/sentiment)<br/>
 			Text mining<br/>              
 </td></tr>
+<tr><th align="left">Privacy</th><td>
+Form-based capture requires explicit permission.<br/> 
+Mic-based capture has serious privacy issues.<br/> 
+Passive social media harvesting has serious privacy issues.<br/>     
+</td></tr>
+<tr><th align="left">Activity Sources</th><td>
+VLE<br/> 
+CRM<br/> 
+Kiosk software<br/> 
+Mobile feedback apps<br/> 
+Social media sites<br/> 
+</td></tr>
 </table>
+
+
+
 
 
 ## 3.0 Blank Template
@@ -44,12 +59,11 @@ Unstructured feedback analysis (e.g. Keatext https://www.keatext.ai/)<br/>
 <table>
 <tr><th align="left">Measure</th><td> </td></tr>
 <tr><th align="left">Description</th><td> </td></tr>
-<tr><th align="left">Methods</th><td>
-<tr><th align="left">Contexts</th><td>
-	                
-</td></tr>
-<tr><th align="left">Algorithms</th><td>
-             
+<tr><th align="left">Methods</th><td> </td>   </tr>
+<tr><th align="left">Contexts</th><td>  </td> </tr>
+<tr><th align="left">Algorithms</th><td> </td></tr>
+<tr><th align="left">Privacy</th><td> </td></tr>
+ <tr><th align="left">Activity Sources</th><td> 
 </td></tr>
 </table>
  
