@@ -269,7 +269,7 @@ Result<br/>
 
 
 <a name="studentpreferences"></a>
-## 2.1 Student Preferences
+## 2.10 Student Preferences
 
 <table>
 <tr><th align="left">Methods</th><td>Online form on kiosk <br/>
@@ -288,7 +288,7 @@ Preferencing Setting<br/>
 
 
 <a name="environmentalaccessibility"></a>
-## 2.1 Environmental accessibility of locations
+## 2.11 Environmental accessibility of locations
 
  <table>
 <tr><th align="left">Methods</th><td>Heat and light sensors with automatic adjustment triggered by automatically sensed student need based on individual. Visual and audio signal reactions relating to position (for example, at lifts). </td>   </tr>
@@ -307,7 +307,7 @@ Environmental reaction for 1 individual may point up that individual’s disabil
 
 
 <a name="studentlocation"></a>
-## 2.1 Student location
+## 2.12 Student location
 
  <table>
 <tr><th align="left">Methods</th><td>built-in mobile device functions<br/>
@@ -343,7 +343,7 @@ More devices, including wearable devices and implants. These are likely to be si
 
 
 <a name="Location"></a>
-## 2.1 Location
+## 2.13 Location
 
  <table>
 <tr><th align="left">Methods</th><td>QR codes (perhaps usage records location of student as the measure)?
@@ -378,7 +378,7 @@ More devices, including wearable devices and implants. These are likely to be si
 </table>
 
 <a name="occupancy"></a>
-## 2.1 Occupancy
+## 2.14 Occupancy
 Using a range of methods, measure the level of occupancy of a space - this could be a room, but also a thoroughfare. This can be used for a range of purposes - for example locating less busy spaces for wayfinding, as well as adapting the heating and lighting based on the current occupancy levels.
 
 
@@ -408,7 +408,7 @@ Predictive occupancy levels for timetabling and room booking or for environmenta
 
 
 <a name="waste"></a>
-## 2.1 Waste
+## 2.15 Waste
 Measure the volume, weight and/or composition of waste to help manage collection and disposal.
 
  <table>
@@ -428,7 +428,7 @@ Place (if locations are mapped)
 </table>
  
 <a name="Wear and Usage"></a>
-## 2.1 Wear and Usage
+## 2.16 Wear and Usage
 Measure the level of wear and/or usage of a facility to schedule preventive maintenance.
 
 <table>
