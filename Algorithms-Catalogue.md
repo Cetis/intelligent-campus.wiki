@@ -18,18 +18,29 @@
 <tr><th align="left">Algorithm</th><td>A*</td></tr>
 <tr><th align="left">Description</th><td>The most common algorithm for quickly finding one of the best routes from a source to a destination</td></tr>
 <tr><th align="left">Measures</th><td>Given a current location and a target location, A* can deliver a path as a series of target nodes. A modified A* algorithm can add additional journey requirements if these are incorporated into the model, e.g. traffic/occupancy, accessibility etc.<td></tr>
-<tr><th align="left">Models</th><td>A* requires that the space to be traversed is represented as an array of linked lists, so that each node (location) has a list of reachable nodes, possibly with other information such as travel time or direction.<td></tr>
+<tr><th align="left">Models</th><td>A* requires that the space to be traversed is represented as an array of linked lists, so that each node (location) has a list of reachable nodes, with each vertex containing information such as travel time.<td></tr>
 <tr><th align="left">Examples</th><td></tr>            
 </table>
 
-## 2.1.1 BFS
+## 2.1.2 BFS
 <table>
 <tr><th align="left">Algorithm</th><td>BFS - Breadth First Search</td></tr>
-<tr><th align="left">Description</th><td>A common algorithm for quickly finding a route from a source to a destination. BFS is fast, but less accurate than A*</td></tr>
-<tr><th align="left">Measures</th><td>Given a current location and a target location, BFS can deliver a path as a series of target nodes. A modified BFS algorithm can add additional journey requirements if these are incorporated into the model, e.g. traffic/occupancy, accessibility etc.<td></tr>
-<tr><th align="left">Models</th><td>BFS requires that the space to be traversed is represented as an array of linked lists, so that each node (location) has a list of reachable nodes, possibly with other information such as travel time or direction.<td></tr>
+<tr><th align="left">Description</th><td>A common algorithm for quickly finding a route from a source to a destination. BFS is fast and always returns the path with the smallest number of steps, but is primarily useful for unweighted graphs.</td></tr>
+<tr><th align="left">Measures</th><td>Given a current location and a target location, BFS can deliver a path as a series of target nodes.<td></tr>
+<tr><th align="left">Models</th><td>BFS requires that the space to be traversed is represented as an array of arrays, so that each node (location) has a list of reachable nodes.<td></tr>
 <tr><th align="left">Examples</th><td></td></tr>
 </table>
+
+## 2.1.2 Dijkstra's algorithm
+
+<table>
+<tr><th align="left">Algorithm</th><td>Dijkstra's algorithm </td></tr>
+<tr><th align="left">Description</th><td>One of the first wayfinding algorithms. For a given source node in the graph, the algorithm finds the shortest path between that node and every other. It can also be used for finding the shortest paths from a single node to a single destination node by stopping the algorithm once the shortest path to the destination node has been determined.</td></tr>
+<tr><th align="left">Measures</th><td> </td></tr>
+<tr><th align="left">Models</th><td>The algorithm requires that the space is represented as a set of nodes and vertices with travel time (or some other factor) on each vertex.<td></tr>
+<tr><th align="left">Examples</th><td>  </td></tr>  
+</table>
+
 
 ## 3.0 Blank Template
 
