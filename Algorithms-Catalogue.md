@@ -31,7 +31,7 @@
 <tr><th align="left">Examples</th><td></td></tr>
 </table>
 
-## 2.1.2 Dijkstra's algorithm
+## 2.1.3 Dijkstra's algorithm
 
 <table>
 <tr><th align="left">Algorithm</th><td>Dijkstra's algorithm </td></tr>
@@ -41,8 +41,7 @@
 <tr><th align="left">Examples</th><td>  </td></tr>  
 </table>
 
-
-## 3.0 Blank Template
+## 2.1.4 ACO
 
 <table>
 <tr><th align="left">Algorithm</th><td> </td></tr>
@@ -50,4 +49,17 @@
 <tr><th align="left">Measures</th><td> </td></tr>
 <tr><th align="left">Examples</th><td>  </td></tr>  
 </table>
+## 2.1.4 ACO
+
+<table>
+<tr><th align="left">Algorithm</th><td> </td></tr>
+<tr><th align="left">Description</th><td> </td></tr>
+<tr><th align="left">Measures</th><td> </td></tr>
+<tr><th align="left">Examples</th><td>  </td></tr>  
+</table>
+
+
+## 2.1.5 A* with Knowledge Levels
+
+Combines a heuristic pathfinding algorithm such as A* with multiple levels of knowledge within the representation. For example, first running A* to find the shortest route between buildings, then again to find the shortest route within the target building.
  
