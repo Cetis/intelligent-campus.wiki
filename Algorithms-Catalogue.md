@@ -49,15 +49,6 @@
 <tr><th align="left">Measures</th><td> </td></tr>
 <tr><th align="left">Examples</th><td>  </td></tr>  
 </table>
-## 2.1.4 ACO
-
-<table>
-<tr><th align="left">Algorithm</th><td> </td></tr>
-<tr><th align="left">Description</th><td> </td></tr>
-<tr><th align="left">Measures</th><td> </td></tr>
-<tr><th align="left">Examples</th><td>  </td></tr>  
-</table>
-
 
 ## 2.1.5 A* with Knowledge Levels
 
