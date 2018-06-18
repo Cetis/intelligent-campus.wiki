@@ -18,7 +18,7 @@
 <tr><th align="left">Algorithm</th><td>A*</td></tr>
 <tr><th align="left">Description</th><td>The most common algorithm for quickly finding one of the best routes from a source to a destination</td></tr>
 <tr><th align="left">Measures</th><td>Given a current location and a target location, A* can deliver a path as a series of target nodes. A modified A* algorithm can add additional journey requirements if these are incorporated into the model, e.g. traffic/occupancy, accessibility etc.<td></tr>
-<tr><th align="left">Models</th><td>A* requires that the space to be traversed is represented as an array of linked lists, so that each node (location) has a list of reachable nodes, with each vertex containing information such as travel time accessibility, congestion etc.<td></tr>
+<tr><th align="left">Models</th><td>A* requires that the space to be traversed is represented as an array of linked lists, so that each node (location) has a list of reachable nodes, with each vertex containing information such as travel time accessibility, congestion etc. A* can also use a square grid system, where each node is a square taken from a map and marked as passable/impassable, for example from scanning a real-world map.<td></tr>
 <tr><th align="left">Examples</th><td></tr>            
 </table>
 
