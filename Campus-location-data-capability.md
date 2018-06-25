@@ -14,4 +14,4 @@ Typical output from a generic facilities management platform
 Output from a comprehensive BIM/FMS system in IFC format
 
 ## Level 4: All locations identified with spatial relationship modelling
-Enhanced output such as [[BISDM | Data Standards and Data Sources]] or [[FISDM | Data Standards and Data Sources]]
+Enhanced output such as [[BISDM | Data Standards and Data Sources#wiki-bisdm]] or [[FISDM | Data Standards and Data Sources#wiki-fisdm]]
