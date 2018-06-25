@@ -1,5 +1,9 @@
 # Spatial Data Models
 
+Data models to support spatial navigation within and between buildings by modelling the space, usually based on existing Building Information Models.
+
+_Note - As an alternative to spatial modelling, Microsoft Research looked at recording user paths - see https://www.microsoft.com/en-us/research/blog/path-guide-new-approach-indoor-navigation/_
+
 ## BISDM - Building Interior Space Data Model
 Developed by ESRI, BISDM is a Spatial Data Model (SDM) that builds on typical Building Information Models (BIM).
 
