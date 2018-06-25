@@ -4,6 +4,19 @@ Data models to support spatial navigation within and between buildings by modell
 
 _Note - As an alternative to spatial modelling, Microsoft Research looked at recording user paths - see https://www.microsoft.com/en-us/research/blog/path-guide-new-approach-indoor-navigation/_
 
+## IFC
+IFC is the standard interchange format for Building Information Models (BIM). It has been ratified as ISO 16739.
+
+https://www.buildingsmart.org/about/what-is-openbim/ifc-introduction/
+
+Although not designed with navigation in mind, there has been work to derive routing models, e.g.:
+
+https://link.springer.com/chapter/10.1007/978-3-642-55334-9_10
+
+See also: https://link.springer.com/article/10.1186/s40327-017-0048-z
+
+"IFC specifies virtual representations of building objects as well as their attributes and relationships. It includes most types of geometry, supports many classes of attributes (Eastman, 2012). Although IFC is an open standard, its complex nature makes information retrieval from an IFC model difficult (Zhang & Issa, 2011). The richness and redundancy of the full IFC model constitute an obstacle for particular use cases, as it cannot be fully supported by many specialized applications, and useful IFC subsets should be identified. Model View Definition (MVD), the Information Delivery Manual (IDM), and Semantic Exchange Modules (SEM) concepts have been introduced to efficiently reduce the scope of the full IFC model (Zhang et al., 2013). There is the on-going research on semantically precise and reusable model views and their implementations in real projects."
+
 ## BISDM - Building Interior Space Data Model
 Developed by ESRI, BISDM is a Spatial Data Model (SDM) that builds on typical Building Information Models (BIM).
 
