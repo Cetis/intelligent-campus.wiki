@@ -4,7 +4,7 @@ Data models to support spatial navigation within and between buildings by modell
 
 _Note - As an alternative to spatial modelling, Microsoft Research looked at recording user paths - see https://www.microsoft.com/en-us/research/blog/path-guide-new-approach-indoor-navigation/_
 
-## [IFC](#ifc)
+## IFC
 IFC is the standard interchange format for Building Information Models (BIM). It has been ratified as ISO 16739.
 
 https://www.buildingsmart.org/about/what-is-openbim/ifc-introduction/
