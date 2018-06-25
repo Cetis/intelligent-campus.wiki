@@ -11,7 +11,7 @@ Typical output from a timetable system
 Typical output from a generic facilities management platform
 
 ## Level 4: All locations identified and mapped to BIM
-Output from a comprehensive BIM/FMS system in [[IFC | Data Standards and Data Sources#wiki-IFC]] format
+Output from a comprehensive BIM/FMS system in [[IFC | Data Standards and Data Sources#wiki-ifc]] format
 
 ## Level 4: All locations identified with spatial relationship modelling
 Enhanced output such as [[BISDM | Data Standards and Data Sources#wiki-bisdm]] or [[FISDM | Data Standards and Data Sources#wiki-fisdm]]
