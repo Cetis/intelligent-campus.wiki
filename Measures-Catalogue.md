@@ -10,6 +10,15 @@
 	*	 2.7 [Assessment of needs of students with disabilities](./Measures-Catalogue#disabilities)
 	*	 2.8 [Assessment of students circumstances](./Measures-Catalogue#assessmentofcircumstancess)
 	*	 2.9 [Physical Well Being](./Measures-Catalogue#physical)
+	*	 2.10 [Student Preferences](./Measures-Catalogue#studentpreferences)
+	*	 2.11 [Environmental Accessibility](./Measures-Catalogue#environmentalaccessibility)
+	*	 2.12 [Student Location](./Measures-Catalogue#studentlocation)
+	*	 2.13 [Location](./Measures-Catalogue#location)
+	*	 2.14 [Occupancy](./Measures-Catalogue#Occupancy)
+	*	 2.15 [Waste](./Measures-Catalogue#waste)
+	*	 2.16 [Wear and usage](./Measures-Catalogue#Wearandusage)
+	*	 2.17 [Energy Use](./Measures-Catalogue#energyuse)
+	*	 2.18 [Utilisation](./Measures-Catalogue#utilisation)
 
 
 
@@ -143,9 +152,10 @@ Social media sites<br/>
 ## 2.4 Formal assessments
 Grades and results that have been given or award from an institution. Not limited to results from the current institution. May also include timetable information.
 <table>
-<tr><th align="left">Methods</th><td> </td>
+<tr><th align="left">Methods</th><td>
 Grading Systems<br/>
-Entry information<br/>
+Entry information<br/> </td>
+
 </tr>
 <tr><th align="left">Contexts</th><td>
 Student<br/>
@@ -346,32 +356,32 @@ More devices, including wearable devices and implants. These are likely to be si
 ## 2.13 Location
 
  <table>
-<tr><th align="left">Methods</th><td>QR codes (perhaps usage records location of student as the measure)?
-geo-location via GPS; integration with maps
-location, traffic and people flow data (eg open traffic data)
-Augmented reality technologies
-mobile and wearable technologies
-Simultaneous localization and mapping (SLAM)
+<tr><th align="left">Methods</th><td>QR codes (perhaps usage records location of student as the measure)?<br/>
+geo-location via GPS; integration with maps<br/>
+location, traffic and people flow data (eg open traffic data)<br/>
+Augmented reality technologies<br/>
+mobile and wearable technologies<br/>
+Simultaneous localization and mapping (SLAM)<br/>
  </td>   </tr>
-<tr><th align="left">Contexts</th><td>Location: geo-location broadly
+<tr><th align="left">Contexts</th><td>Location: geo-location broadly<br/>
 Place (within a geo-location): Accuracy of pin-pointing > depends on technology used; integration with maps (if any) 
-Module or Course: Learning opportunity (module), or ad hoc learning - informal learning link (not sure how this context could be captured)?
-Student
-Student on module instance
-Student on course instance
-Institution / inst_tier: campus-based location data
-City (or other broader location context than campus / institution)  </td> </tr>
+Module or Course: Learning opportunity (module), or ad hoc learning - informal learning link (not sure how this context could be captured)?<br/>
+Student<br/>
+Student on module instance<br/>
+Student on course instance<br/>
+Institution / inst_tier: campus-based location data<br/>
+City (or other broader location context than campus / institution) <br/> </td> </tr>
 <tr> <th align="left">Algorithms</th><td>Way-finding
-Integration with maps
-Integration with timetables
+Integration with maps<br/>
+Integration with timetables<br/>
  </td></tr>
 <tr><th align="left">Privacy</th><td>Data capture for explicit tracking of individuals
 Anonymisation
 How is location data to be used in relation to interventions or other actions? </td></tr>
  <tr><th align="left">Activity Sources</th><td> Mobile devices
-Wifi nodes and other campus infrastructure sensors
-Bluetooth nodes
-Traffic flow data
+Wifi nodes and other campus infrastructure sensors<br/>
+Bluetooth nodes<br/>
+Traffic flow data<br/>
 More devices, including wearable devices and implants. These are likely to be similar to smart phone sources?! Headsets, glasses, watches and wristbands.
 
 </td></tr>
@@ -383,23 +393,23 @@ Using a range of methods, measure the level of occupancy of a space - this could
 
 
  <table>
-<tr><th align="left">Methods</th><td>Passive infrared
-Wifi Triangulation
-Swipe cards
-Smart cards/lanyards and NFC
+<tr><th align="left">Methods</th><td>Passive infrared<br/>
+Wifi Triangulation<br/>
+Swipe cards<br/>
+Smart cards/lanyards and NFC<br/>
  </td>   </tr>
-<tr><th align="left">Contexts</th><td>Time
-Location (if method has geo metadata)
-Place (if locations are mapped)
-Module (it time and place connected to timetable)
-Student (if student ID is passively captured, e.g. by NFC and smart card)
-Student on Module Instance (if student and module both captured)
-Bookings (if resource is bookable)
+<tr><th align="left">Contexts</th><td>Time<br/>
+Location (if method has geo metadata)<br/>
+Place (if locations are mapped)<br/>
+Module (it time and place connected to timetable)<br/>
+Student (if student ID is passively captured, e.g. by NFC and smart card)<br/>
+Student on Module Instance (if student and module both captured)<br/>
+Bookings (if resource is bookable)<br/>
  </td> </tr>
-<tr><th align="left">Algorithms</th><td>Way-finding
-Integration with maps
-Integration with timetables
-Predictive occupancy levels for timetabling and room booking or for environmental control, or for providing “busy times” information for users
+<tr><th align="left">Algorithms</th><td>Way-finding<br/>
+Integration with maps<br/>
+Integration with timetables<br/>
+Predictive occupancy levels for timetabling and room booking or for environmental control, or for providing “busy times” <br/>information for users<br/>
  </td></tr>
 <tr><th align="left">Privacy</th><td> </td></tr>
  <tr><th align="left">Activity Sources</th><td> Building management systems
@@ -412,13 +422,13 @@ Predictive occupancy levels for timetabling and room booking or for environmenta
 Measure the volume, weight and/or composition of waste to help manage collection and disposal.
 
  <table>
-<tr><th align="left">Methods</th><td>Bins with built-in weighing scales or fill mark sensors
-Using cameras to detect the level of ambient litter
-QR codes to scan bins when the need emptying
+<tr><th align="left">Methods</th><td>Bins with built-in weighing scales or fill mark sensors<br/>
+Using cameras to detect the level of ambient litter<br/>
+QR codes to scan bins when the need emptying<br/>
 QR codes on articles to aid choice of disposal </td>   </tr>
-<tr><th align="left">Contexts</th><td>Time
-Location (if method has geo metadata)
-Place (if locations are mapped)
+<tr><th align="left">Contexts</th><td>Time<br/>
+Location (if method has geo metadata)<br/>
+Place (if locations are mapped)<br/>
 
   </td> </tr>
 <tr><th align="left">Algorithms</th><td>Predicting time-to-full based on previous patterns to schedule preventative clean up </td></tr>
@@ -427,19 +437,19 @@ Place (if locations are mapped)
 </td></tr>
 </table>
  
-<a name="Wear and Usage"></a>
+<a name="Wearandusage"></a>
 ## 2.16 Wear and Usage
 Measure the level of wear and/or usage of a facility to schedule preventive maintenance.
 
 <table>
-<tr><th align="left">Methods</th><td>Usage counters 
-Usage timers, for example on PCs
-Built-in internal diagnostic sensors 
+<tr><th align="left">Methods</th><td>Usage counters <br/>
+Usage timers, for example on PCs<br/>
+Built-in internal diagnostic sensors <br/>
  </td>   </tr>
-<tr><th align="left">Contexts</th><td>Time
-Location (if method has geo metadata)
-Place (if locations are mapped)
-Facility/Item
+<tr><th align="left">Contexts</th><td>Time<br/>
+Location (if method has geo metadata)<br/>
+Place (if locations are mapped)<br/>
+Facility/Item<br/>
   </td> </tr>
 <tr><th align="left">Algorithms</th><td>Predictive preventive maintenance </td></tr>
 <tr><th align="left">Privacy</th><td>Data should only relate to the facility, not the user </td></tr>
@@ -450,6 +460,52 @@ IT Service management systems.
 </table>
 
 Many complex facilities already have built-in systems for this, such as vending machines and printers, that work with external services contracts. However, the same approach can be adapted for in-house facilities and systems without internal diagnostics.
+
+
+
+<a name="energyuse"></a>
+## 2.17 Energy Use
+Using Smart Metering or similar, provide a measure of energy usage.
+
+<table>
+<tr><th align="left">Methods</th><td>Smart Meters</td>   </tr>
+<tr><th align="left">Contexts</th><td>Time<br/>
+Location (depending on granularity of metering system)<br/>
+Research Infrastructure (again, depending on granularity)<br/></td> </tr>
+<tr><th align="left">Algorithms</th><td>Predictive analytics for projected energy use.<br/>
+Predictive pricing analytics for reducing energy cost.<br/>
+Predictive analytics for yield from on-campus solar and wind generators (connecting with external weather data)<br/>
+</td></tr>
+<tr><th align="left">Privacy</th><td>
+Not applicable
+ <tr><th align="left">Activity Sources</th><td>Estate management systems.</td></tr>
+</table>
+
+
+<a name="utilisation"></a>
+## 2.18 Utilisation
+The level of utilisation of a bookable or shared resource, such as parking, or PCs. This could be at a granular level (e.g., which PCs have been booked), aggregate level (e.g. % of parking spaces occupied), or on a waiting time basis (e.g. how long until a pod will become free).
+
+<table>
+<tr><th align="left">Methods</th><td>Direct reporting from information systems, such as timetabling and resource booking.</td>   </tr>
+<tr><th align="left">Contexts</th><td>Time (both the start time and end time of booking are possible)<br/>
+Location of the resource<br/>
+Place (if locations are mapped)<br/>
+Purpose of utilisation (if provided; for example, a room may be booked for a particular use, and this could update signage)<br/>
+The type of resource<br/>
+Module (it booking connected to module)<br/>
+Student (if student ID is used in the booking)<br/>
+Student on Module Instance (if student and module both captured)<br/>
+</td> </tr>
+<tr><th align="left">Algorithms</th><td>Predictive usage - for example how long it is likely to be until the resource is freed up.
+</td></tr>
+<tr><th align="left">Privacy</th><td>
+Not applicable
+ <tr><th align="left">Activity Sources</th><td>Timetabling<br/>
+Other resource booking systems<br/>
+Estate management<br/>
+</td></tr>
+</table>
 
 ## 3.0 Blank Template
 
