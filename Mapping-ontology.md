@@ -1,0 +1,21 @@
+# HE Service Point Ontology 
+
+## Resources
+
+### Universities using OSM
+
+<table>
+<tr><th>University</th><th>University Page</th><th>Additional Information</th></tr>
+<tr><td>University of Cambridge</td><td><a href="http://map.cam.ac.uk/">http://map.cam.ac.uk/</a></td><td><a href="https://wiki.openstreetmap.org/wiki/Cambridge/University_of_Cambridge">Open Street Map Wiki</a></td></tr>
+<tr><td>University of Leicester</td><td><a href="https://www.le.ac.uk/maps/">https://www.le.ac.uk/maps/</a></td><td></td></tr>
+<tr><td>University of Oxford</td><td><a href="http://maps.ox.ac.uk">http://maps.ox.ac.uk </a></td><td></td></tr>
+<tr><td>University of Southampton</td><td><a href="http://maps.southampton.ac.uk">http://maps.southampton.ac.uk </a></td><td><a href="https://wiki.openstreetmap.org/wiki/University_of_Southampton">Open Street Map Wiki</a></td></tr>
+</table>
+
+
+
+
+## Notes
+
+* Propose we use and extend OSM ontology
+* Outputs, OWL?
