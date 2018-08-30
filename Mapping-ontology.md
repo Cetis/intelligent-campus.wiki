@@ -20,23 +20,15 @@
 * Propose we use and extend OSM ontology
 * Outputs, OWL?
 
-{{Languages}}
-
-'''Elements''' are the basic components of OpenStreetMap's ''conceptual data model of the physical world''. They consist of 
-* '''[[node]]s''' (defining points in space), 
-* '''[[way]]s''' (defining linear features and area boundaries), and 
-* '''[[relation]]s''' (which are sometimes used to explain how other elements work together). 
-All of the above can have one or more associated [[tag]]s (which describe the meaning of a particular element).
-
 
 
 ## List of Map Elements
 
 <table>
 <tr><th>Entity Name</th><th>Description</th><th>Open Street Map</th><th>Example</th></tr>
-<tr><td>Node</td><td></td><td></td></tr>
-<tr><td>Way</td><td></td><td></td></tr>
-<tr><td>Relation</td><td></td><td></td></tr>
+<tr><td>Node</td><td></td><td></td><td></td></tr>
+<tr><td>Way</td><td></td><td></td><td></td></tr>
+<tr><td>Relation</td><td></td><td></td><td></td></tr>
 </table>
 
 ## Keys
@@ -44,12 +36,12 @@ All of the above can have one or more associated [[tag]]s (which describe the me
 
 <table>
 <tr><th>Key Name</th><th>Description</th><th>Open Street Map</th><th>Example</th></tr>
-<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
 </table>
 
 ## Values
 
 <table>
 <tr><th>Value Name</th><th>Description</th><th>Open Street Map</th><th>Example</th></tr>
-<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
 </table>
