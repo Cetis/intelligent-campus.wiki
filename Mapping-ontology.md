@@ -19,3 +19,23 @@
 
 * Propose we use and extend OSM ontology
 * Outputs, OWL?
+
+
+## List of entities
+
+<table>
+<tr><th>Entity Name</th><th>Description</th><th>Open Street Map</th><th>Example</th></tr>
+</table>
+
+## Keys
+
+
+<table>
+<tr><th>Key Name</th><th>Description</th><th>Open Street Map</th><th>Example</th></tr>
+</table>
+
+## Values
+
+<table>
+<tr><th>Value Name</th><th>Description</th><th>Open Street Map</th><th>Example</th></tr>
+</table>
