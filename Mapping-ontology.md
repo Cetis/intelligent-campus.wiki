@@ -23,7 +23,86 @@ The HE service point ontology is based upon [OpenStreetMap tags](https://wiki.op
 </table>
 
 
+
+## Point of Service Entities
+
+### ATM
+
+### Building
+
+### Cafe
+
+### Defibrillator
+
+###
+
+### Library
+<table>
+<tr><th align="left">label</th><td>Library</td></tr>
+<tr><th align="left">Description</th><td>Organised collection of resources</td></tr>
+<tr><th align="left">Open Street Tag</th><td><a href="https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dlibrary"> amenity=library</a></td></tr>
+<tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Q13226383">Q13226383</a> </td></tr>
+<tr><th align="left">Releated Properties</th><td><ul><li><a href="./Mapping-ontology.md#entrance">Entrance</a></li><li><a href="./Mapping-ontology.md#operator">Operator</a></li><li><a href="./Mapping-ontology.md#name">Name</a></li><li><a href="./Mapping-ontology.md#wheelchair">Wheelchair</a></li><li></ul> </td></tr>
+</table>
+
+Open Street Map Example:
+``` 
+amenity=university
+```
+
+### Parking
+<table>
+<tr><th align="left">label</th><td>Library</td></tr>
+<tr><th align="left">Description</th><td>Organised collection of resources</td></tr>
+<tr><th align="left">Open Street Tag</th><td><a href="https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dlibrary"> amenity=library</a></td></tr>
+<tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Q13226383">Q13226383</a> </td></tr>
+</table>
+
+Open Street Map Example:
+``` 
+amenity=parking
+```
+
+### Place of Worship
+
+### University
+<table>
+<tr><th align="left">label</th><td>University</td></tr>
+<tr><th align="left">Description</th><td>Academic institution for further education</td></tr>
+<tr><th align="left">Open Street Tag</th><td><a href="https://wiki.openstreetmap.org/wiki/Tag:amenity%3Duniversity">amenity=university</a></td></tr>
+<tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Q3918">Q3918</a> </td></tr>
+</table>
+
+Open Street Map Example:
+``` 
+operator=University of Jisc
+name=Manchester Campus (University of Jisc)
+```
+
+### Workstation
+
+
+### Waste
+
+
+
 ## Property Entities
+
+### Entrance
+
+<table>
+<tr><th align="left">label</th><td> Entrance</td></tr>
+<tr><th align="left">Description</th><td>The point where you can go into a building or enclosed area </td></tr>
+<tr><th align="left">Usage Note</th><td>May contain the type of entrance, users may want to use <a href="https://wiki.openstreetmap.org/wiki/Key:entrance#Tagging">OSM valid values</a> for compatibility. Items with the entrance property may also be interested in the Wheelchair property</td></tr>
+<tr><th align="left">Open Street Key</th><td><a href="https://wiki.openstreetmap.org/wiki/Key:entrance">Enterance</a></td></tr>
+<tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Q1137365">Q1137365</a> </td></tr>
+</table>
+
+Open Street Map Example:
+```
+ entrance=main_entrance
+```
+
 
 ### Operator
 
@@ -31,11 +110,11 @@ The HE service point ontology is based upon [OpenStreetMap tags](https://wiki.op
 <tr><th align="left">label</th><td> Operator</td></tr>
 <tr><th align="left">Description</th><td>Organisation that operates the facility or service</td></tr>
 <tr><th align="left">Usage Note</th><td>May be same as name, or name may store campus or site name</td></tr>
-<tr><th align="left">Open Street Key</th><td><a href="https://wiki.openstreetmap.org/wiki/Key:operator"> ⟨key⟩</a></td></tr>
+<tr><th align="left">Open Street Key</th><td><a href="https://wiki.openstreetmap.org/wiki/Key:operator">Operator</a></td></tr>
 <tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Property:P137">P137</a> </td></tr>
 </table>
 
-Example:
+Open Street Map Example:
 ```
 operator=University of Jisc
 name=Manchester Campus (University of Jisc)
@@ -47,34 +126,27 @@ name=Manchester Campus (University of Jisc)
 <tr><th align="left">label</th><td> Name</td></tr>
 <tr><th align="left">Description</th><td> Noun that refers to entity</td></tr>
 <tr><th align="left">Usage Note</th><td>May be same as Operator</td></tr>
-<tr><th align="left">Open Street Key</th><td><a href="https://wiki.openstreetmap.org/wiki/Key:name"> ⟨key⟩</a></td></tr>
+<tr><th align="left">Open Street Key</th><td><a href="https://wiki.openstreetmap.org/wiki/Key:name">name</a></td></tr>
 <tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Q147276">Q147276</a> </td></tr>
 </table>
 
-Example:
+Open Street Map Example:
 ``` 
 operator=University of Jisc
 name=Manchester Campus (University of Jisc)
 ```
 
-## Item Entities
+### wheelchair
 
-### Library
 <table>
-<tr><th align="left">label</th><td>Library</td></tr>
-<tr><th align="left">Description</th><td>Organised collection of resources</td></tr>
-<tr><th align="left">Open Street Tag</th><td><a href="https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dlibrary"> ⟨key = value⟩</a></td></tr>
-<tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Q13226383">Q13226383</a> </td></tr>
+<tr><th align="left">label</th><td> Wheelchair</td></tr>
+<tr><th align="left">Description</th><td>Describes wheelchair accessibility of location or event </td></tr>
+<tr><th align="left">Usage Note</th><td>Sugguested values of property: yes, limited, no, designated</td></tr>
+<tr><th align="left">Open Street Key</th><td><a href="https://wiki.openstreetmap.org/wiki/Key:wheelchair">wheelchair</a></td></tr>
+<tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Property:P2846">P2846</a> </td></tr>
 </table>
 
-Example
-
-### University
-<table>
-<tr><th align="left">label</th><td>University</td></tr>
-<tr><th align="left">Description</th><td>Academic institution for further education</td></tr>
-<tr><th align="left">Open Street Tag</th><td><a href="https://wiki.openstreetmap.org/wiki/Tag:amenity%3Duniversity">⟨key = value⟩</a></td></tr>
-<tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Q3918">Q3918</a> </td></tr>
-</table>
-
-Example
+Open Street Map Example:
+```
+wheelchair=yes
+```
