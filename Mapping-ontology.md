@@ -95,7 +95,7 @@ The HE service point ontology is based upon [OpenStreetMap tags](https://wiki.op
 <tr><th align="left">Description</th><td>Academic institution for further education</td></tr>
 <tr><th align="left">Open Street Map</th><td><a href="https://wiki.openstreetmap.org/wiki/Tag:amenity%3Duniversity">amenity=university</a></td></tr>
 <tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Q3918">Q3918</a> </td></tr>
-<tr><th align="left">Releated Properties</th><td><ul><li><a href="./Mapping-ontology#capacity">Capacity</a><a href="./Mapping-ontology#entrance">Entrance</a></li><li><a href="./Mapping-ontology#operator">Operator</a></li><li><a href="./Mapping-ontologymd#name">Name</a></li><li><a href="./Mapping-ontologymd#reference">Reference</a></li><li><a href="./Mapping-ontology#wheelchair">Wheelchair</a></li></ul> </td></tr>
+<tr><th align="left">Releated Properties</th><td><ul><li><a href="./Mapping-ontology#capacity">Capacity</a></li><li><a href="./Mapping-ontology#entrance">Entrance</a></li><li><a href="./Mapping-ontology#operator">Operator</a></li><li><a href="./Mapping-ontologymd#name">Name</a></li><li><a href="./Mapping-ontologymd#reference">Reference</a></li><li><a href="./Mapping-ontology#wheelchair">Wheelchair</a></li></ul> </td></tr>
 </table>
 
 
@@ -105,7 +105,7 @@ The HE service point ontology is based upon [OpenStreetMap tags](https://wiki.op
 <tr><th align="left">Description</th><td>Facility that provides controlled conditions or equipment</td></tr>
 <tr><th align="left">Open Street Map</th><td>?</td></tr>
 <tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Q3918">Q3918</a> </td></tr>
-<tr><th align="left">Releated Properties</th><td><ul><li><a href="./Mapping-ontology#capacity">Capacity</a><a href="./Mapping-ontology#entrance">Entrance</a></li><li><a href="./Mapping-ontology#operator">Operator</a></li><li><a href="./Mapping-ontologymd#name">Name</a></li><li><a href="./Mapping-ontologymd#reference">Reference</a></li><li><a href="./Mapping-ontology#wheelchair">Wheelchair</a></li></ul> </td></tr>
+<tr><th align="left">Releated Properties</th><td><ul><li><a href="./Mapping-ontology#capacity">Capacity</a></li><li><a href="./Mapping-ontology#entrance">Entrance</a></li><li><a href="./Mapping-ontology#operator">Operator</a></li><li><a href="./Mapping-ontologymd#name">Name</a></li><li><a href="./Mapping-ontologymd#reference">Reference</a></li><li><a href="./Mapping-ontology#wheelchair">Wheelchair</a></li></ul> </td></tr>
 </table>
 
 ### Waste_container
@@ -115,7 +115,7 @@ The HE service point ontology is based upon [OpenStreetMap tags](https://wiki.op
 <tr><th align="left">Description</th><td>Container that holds waste</td></tr>
 <tr><th align="left">Open Street Map</th><td><a href="https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dwaste_disposal">amenity=disposal</a></td></tr>
 <tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Q216530">Q216530</a></td></tr>
-<tr><th align="left">Releated Properties</th><td><ul><li></li><li><a href="./Mapping-ontology#operator">Operator</a></li><li><a href="./Mapping-ontologymd#name">Name</a></li><li><a href="./Mapping-ontologymd#reference">Reference</a></li></ul> </td></tr>
+<tr><th align="left">Releated Properties</th><td><ul><li><a href="./Mapping-ontology#operator">Operator</a></li><li><a href="./Mapping-ontologymd#name">Name</a></li><li><a href="./Mapping-ontologymd#reference">Reference</a></li></ul> </td></tr>
 </table>
 
 ## Properties
