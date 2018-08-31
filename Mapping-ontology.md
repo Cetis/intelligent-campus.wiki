@@ -27,14 +27,34 @@ The HE service point ontology is based upon [OpenStreetMap tags](https://wiki.op
 ## Point of Service Entities
 
 ### ATM
+<table>
+<tr><th align="left">label</th><td>ATM</td></tr>
+<tr><th align="left">Description</th><td>An automated teller machine (ATM)</td></tr>
+<tr><th align="left">Open Street Map</th><td><a href="https://wiki.openstreetmap.org/wiki/Tag:amenity%3Datm"> amenity=atm</a></td></tr>
+<tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Q81235">Q81235</a> </td></tr>
+<tr><th align="left">Releated Properties</th><td><ul><a href="./Mapping-ontology#operator">Operator</a></li><li><a href="./Mapping-ontology#reference">Reference</a></li></td></tr>
+</table>
+
 
 ### Building
+<table>
+<tr><th align="left">label</th><td>Building</td></tr>
+<tr><th align="left">Description</th><td>Organised collection of resources</td></tr>
+<tr><th align="left">Open Street Map</th><td><a href="https://wiki.openstreetmap.org/wiki/Key:building"> building</a></td></tr>
+<tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Q41176">Q41176</a> </td></tr>
+<tr><th align="left">Releated Properties</th><td><ul><li><a href="./Mapping-ontology#entrance">Entrance</a></li><li><a href="./Mapping-ontology#operator">Operator</a></li><li><a href="./Mapping-ontology#name">Name</a></li><li><a href="./Mapping-ontologymd#reference">Reference</a></li><li><a href="./Mapping-ontology#wheelchair">Wheelchair</a></li></ul> </td></tr>
+</table>
 
-### Cafe
+### Catering
+<table>
+<tr><th align="left">label</th><td>Catering</td></tr>
+<tr><th align="left">Description</th><td>Food service</td></tr>
+<tr><th align="left">Open Street Map</th><td><a href="https://wiki.openstreetmap.org/wiki/Tag:amenity%3Drestaurant"> amenity=restaurant</a></td></tr>
+<tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Q777754">Q777754</a> </td></tr>
+<tr><th align="left">Releated Properties</th><td><ul><li><a href="./Mapping-ontology#capacity">Capacity</a></l1><li><a href="./Mapping-ontology#entrance">Entrance</a></li><li><a href="./Mapping-ontology#operator">Operator</a></li><li><a href="./Mapping-ontology#name">Name</a></li><li><a href="./Mapping-ontologymd#reference">Reference</a></li><li><a href="./Mapping-ontology#wheelchair">Wheelchair</a></li></ul> </td></tr>
+</table>
 
-### Defibrillator
-
-###
+### Defibrillator (need a higherlevel entity for things like this)
 
 ### Library
 <table>
@@ -42,7 +62,7 @@ The HE service point ontology is based upon [OpenStreetMap tags](https://wiki.op
 <tr><th align="left">Description</th><td>Organised collection of resources</td></tr>
 <tr><th align="left">Open Street Tag</th><td><a href="https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dlibrary"> amenity=library</a></td></tr>
 <tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Q13226383">Q13226383</a> </td></tr>
-<tr><th align="left">Releated Properties</th><td><ul><li><a href="./Mapping-ontology#entrance">Entrance</a></li><li><a href="./Mapping-ontology#operator">Operator</a></li><li><a href="./Mapping-ontologymd#name">Name</a></li><li><a href="./Mapping-ontology#wheelchair">Wheelchair</a></li></ul> </td></tr>
+<tr><th align="left">Releated Properties</th><td><ul><li><a href="./Mapping-ontology#entrance">Entrance</a></li><li><a href="./Mapping-ontology#operator">Operator</a></li><li><a href="./Mapping-ontologymd#name">Name</a></li><li><a href="./Mapping-ontologymd#reference">Reference</a></li><li><a href="./Mapping-ontology#wheelchair">Wheelchair</a></li></ul> </td></tr>
 </table>
 
 Open Street Map Example:
@@ -52,11 +72,13 @@ amenity=university
 
 ### Parking
 <table>
-<tr><th align="left">label</th><td>Library</td></tr>
-<tr><th align="left">Description</th><td>Organised collection of resources</td></tr>
-<tr><th align="left">Open Street Tag</th><td><a href="https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dlibrary"> amenity=library</a></td></tr>
-<tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Q13226383">Q13226383</a> </td></tr>
+<tr><th align="left">label</th><td>Parking</td></tr>
+<tr><th align="left">Description</th><td>Area that is intended for parking vehicles</td></tr>
+<tr><th align="left">Open Street Tag</th><td><a href="https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dparking"> amenity=parking</a></td></tr>
+<tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Q6501349">Q6501349</a> </td></tr>
+<tr><th align="left">Releated Properties</th><td><ul><li><a href="./Mapping-ontology#capacity">Capacity</a><a href="./Mapping-ontology#entrance">Entrance</a></li><li><a href="./Mapping-ontology#operator">Operator</a></li><li><a href="./Mapping-ontologymd#name">Name</a></li><li><a href="./Mapping-ontologymd#reference">Reference</a></li><li><a href="./Mapping-ontology#wheelchair">Wheelchair</a></li></ul> </td></tr>
 </table>
+
 
 Open Street Map Example:
 ``` 
@@ -88,13 +110,23 @@ name=Manchester Campus (University of Jisc)
 
 ## Property Entities
 
+### Capacity
+
+<table>
+<tr><th align="left">label</th><td>Capacity</td></tr>
+<tr><th align="left">Description</th><td>Capacity an item is suitable for.</td></tr>
+<tr><th align="left">Usage Note</th><td></td></tr>
+<tr><th align="left">Open Street Key</th><td><a href="https://wiki.openstreetmap.org/wiki/Key:capacity">Capacity</a></td></tr>
+<tr><th align="left">Wikidata</th><td>None?</a> </td></tr>
+</table>
+
 ### Entrance
 
 <table>
 <tr><th align="left">label</th><td> Entrance</td></tr>
 <tr><th align="left">Description</th><td>The point where you can go into a building or enclosed area </td></tr>
 <tr><th align="left">Usage Note</th><td>May contain the type of entrance, users may want to use <a href="https://wiki.openstreetmap.org/wiki/Key:entrance#Tagging">OSM valid values</a> for compatibility. Items with the entrance property may also be interested in the Wheelchair property</td></tr>
-<tr><th align="left">Open Street Key</th><td><a href="https://wiki.openstreetmap.org/wiki/Key:entrance">Enterance</a></td></tr>
+<tr><th align="left">Open Street Key</th><td><a href="https://wiki.openstreetmap.org/wiki/Key:entrance">Entrance</a></td></tr>
 <tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Q1137365">Q1137365</a> </td></tr>
 </table>
 
@@ -135,6 +167,23 @@ Open Street Map Example:
 operator=University of Jisc
 name=Manchester Campus (University of Jisc)
 ```
+
+
+### Reference
+
+<table>
+<tr><th align="left">label</th><td>ref</td></tr>
+<tr><th align="left">Description</th><td>Reference number or code</td></tr>
+<tr><th align="left">Usage Note</th><td>Used for entities that are officially numbered</td></tr>
+<tr><th align="left">Open Street Key</th><td><a href="https://wiki.openstreetmap.org/wiki/Key:ref">ref</a></td></tr>
+<tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Q1334113">Q1334113</a> </td></tr>
+</table>
+
+Open Street Map Example:
+``` 
+ref=1
+```
+
 
 ### wheelchair
 
