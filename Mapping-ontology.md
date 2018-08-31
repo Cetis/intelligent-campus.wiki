@@ -1,6 +1,7 @@
-# HE Service Point Ontology 
+# HE Service Point Mapping Ontology 
 
-## Resources
+## Rationale
+The HE service point ontology is based upon [OpenStreetMap tags](https://wiki.openstreetmap.org/wiki/Tags) and where possible a link to an Open Street Map key:value pair (tag) will be supplied. Where there is no Open Street Map key pair, a wikidata entry will be provided.
 
 ### Universities using OSM
 
@@ -13,47 +14,21 @@
 </table>
 
 
+## Vocab
 
 
-## Notes
-
-* Propose we use and extend OSM ontology
-* Outputs, OWL?
-
-
-
-## List of Map Elements
-
+### University
 <table>
-<tr><th>Entity Name</th><th>Description</th><th>Open Street Map</th></tr>
-<tr><td>Node</td><td></td><td></td></tr>
-<tr><td>Way</td><td></td><td></td></tr>
-<tr><td>Relation</td><td></td><td></td></tr>
+<tr><th align="left">label</th><td>University</td></tr>
+<tr><th align="left">Description</th><td>Academic institution for further education</td></tr>
+<tr><th align="left">Open Street Tag ⟨key = value⟩</th><td><a href="https://wiki.openstreetmap.org/wiki/Tag:amenity%3Duniversity">yes</a></td></tr>
+<tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Q3918"></a> </td></tr>
 </table>
-
-## Keys
-The following Keys..
-
-### Amenity
-<table>
-<tr><th align="left">Key</th><td>Amenity</td></tr>
-<tr><th align="left">Description</th><td></td></tr>
-<tr><th align="left">Open Street Map</th><td><a href="https://wiki.openstreetmap.org/wiki/Key:amenity">yes</a></td></tr>
-<tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Q13226383"</a> </td></tr>
-<tr><th align="left">Typical Values</th><td>[Library](./Mapping-ontology.md#library)  </td></tr>
-</table>
-
-
-
-
-## Values
-The following Values..
-
 
 ### Library
 <table>
-<tr><th align="left">Value</th><td>Library</td></tr>
-<tr><th align="left">Description</th><td></td></tr>
+<tr><th align="left">label</th><td>Library</td></tr>
+<tr><th align="left">Description</th>Organized collection of resources<td></td></tr>
 <tr><th align="left">Open Street Map</th><td><a href="https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dlibrary">yes</a></td></tr>
 <tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Q13226383"</a> </td></tr>
 </table>
