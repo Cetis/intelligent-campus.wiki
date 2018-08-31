@@ -38,7 +38,7 @@ The HE service point ontology is based upon [OpenStreetMap tags](https://wiki.op
 <tr><th align="left">Description</th><td>An automated teller machine (ATM)</td></tr>
 <tr><th align="left">Open Street Map</th><td><a href="https://wiki.openstreetmap.org/wiki/Tag:amenity%3Datm"> amenity=atm</a></td></tr>
 <tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Q81235">Q81235</a> </td></tr>
-<tr><th align="left">Properties</th><td><ul><a href="./Mapping-ontology#operator">Operator</a></li><li><a href="./Mapping-ontology#reference">Reference</a></li></td></tr>
+<tr><th align="left">Properties</th><td><ul><li><a href="./Mapping-ontology#operator">Operator</a></li><li><a href="./Mapping-ontology#reference">Reference</a></li></td></tr>
 </table>
 
 ### Building
