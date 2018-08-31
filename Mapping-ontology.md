@@ -23,7 +23,7 @@
 
 # Table of Contents
 *	1.0	Point of Service Entities
-    *	1.1	[Items](./Mapping-ontology#capacity#items)
+    *	1.1	[Items](./Mapping-ontology#items)
 	*	1.2 [Properties](./Mapping-ontology#properties)
 
 ## Rationale
