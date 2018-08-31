@@ -4,7 +4,7 @@ Early information model supporting data and information requirements for Jisc In
 ![Jisc Intelligent Campus information model](https://github.com/Cetis/intelligent-campus/blob/master/InformationModel.png)
 
 ## Narrative example in relation to environmental data
-Words in italic parentheses relate to the information model diagram.
+_(Words in italic parentheses relate to the information model diagram.)_
 
 An HE institution installs Safehouse environmental sensors _(Activity Source)_ in its buildings. Via these sensors the institution can collect real-time data about humidity, temperature and sound levels _(Activity Measures)_. It already has the estate mapped using a BIM system _(Application providing Context Source)_, so that information about locations and some learning and teaching capabilities are captured _(Activity Context)_. The data here includes identification and location of rooms, geolocation of specific points such as entrances, the shapes of buildings and some of characteristics of rooms _(Activity Context)_. Real-time occupancy of rooms is also measured _(Activity Measure)_.
 
