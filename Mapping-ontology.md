@@ -9,8 +9,6 @@
 - Cambridge spent a lot of time in this space and I am following a lot of their best practices to build the ontology
 - Currently it is just in tables, what should a machine readable format look like? Is it even sustainable in tables.
 
-## Rationale
-The HE service point ontology is based upon [OpenStreetMap tags](https://wiki.openstreetmap.org/wiki/Tags) and where possible a link to an Open Street Map key (typically for properties in the vocab) OR key:value pair (typically for items in the vocab) will be supplied. Where there is no suitable Open Street Map key or keypair pair, a wikidata entry will be provided.
 
 ### Universities using OSM
 
@@ -23,8 +21,16 @@ The HE service point ontology is based upon [OpenStreetMap tags](https://wiki.op
 </table>
 
 
+# Table of Contents
+*	1.0	[Point of Service Entities]
+    *	1.1	[Items](./Mapping-ontology#capacity#items)
+	*	1.2 [Properties](./Mapping-ontology#properties)
 
-## Point of Service Entities
+## Rationale
+The HE service point ontology is based upon [OpenStreetMap tags](https://wiki.openstreetmap.org/wiki/Tags) and where possible a link to an Open Street Map key (typically for properties in the vocab) OR key:value pair (typically for items in the vocab) will be supplied. Where there is no suitable Open Street Map key or keypair pair, a wikidata entry will be provided.
+
+
+## Items
 
 ### ATM
 <table>
@@ -112,7 +118,7 @@ The HE service point ontology is based upon [OpenStreetMap tags](https://wiki.op
 <tr><th align="left">Releated Properties</th><td><ul><li></li><li><a href="./Mapping-ontology#operator">Operator</a></li><li><a href="./Mapping-ontologymd#name">Name</a></li><li><a href="./Mapping-ontologymd#reference">Reference</a></li></ul> </td></tr>
 </table>
 
-## Property Entities
+## Properties
 
 ### Capacity
 
