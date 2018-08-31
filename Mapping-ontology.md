@@ -42,7 +42,7 @@ The HE service point ontology is based upon [OpenStreetMap tags](https://wiki.op
 <tr><th align="left">Description</th><td>Organised collection of resources</td></tr>
 <tr><th align="left">Open Street Tag</th><td><a href="https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dlibrary"> amenity=library</a></td></tr>
 <tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Q13226383">Q13226383</a> </td></tr>
-<tr><th align="left">Releated Properties</th><td><ul><li><a href="./Mapping-ontology.md#entrance">Entrance</a></li><li><a href="./Mapping-ontology.md#operator">Operator</a></li><li><a href="./Mapping-ontology.md#name">Name</a></li><li><a href="./Mapping-ontology.md#wheelchair">Wheelchair</a></li><li></ul> </td></tr>
+<tr><th align="left">Releated Properties</th><td><ul><li><a href="https://github.com/Cetis/intelligent-campus/wiki/Mapping-ontology.md#entrance">Entrance</a></li><li><a href="https://github.com/Cetis/intelligent-campus/wiki/Mapping-ontology#operator">Operator</a></li><li><a href="https://github.com/Cetis/intelligent-campus/wiki/Mapping-ontologymd#name">Name</a></li><li><a href="https://github.com/Cetis/intelligent-campus/wiki/Mapping-ontology#wheelchair">Wheelchair</a></li></ul> </td></tr>
 </table>
 
 Open Street Map Example:
