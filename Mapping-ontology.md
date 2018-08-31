@@ -32,17 +32,28 @@
 </table>
 
 ## Keys
+The following Keys..
 
-
+### Amenity
 <table>
-<tr><th>Key Name</th><th>Description</th><th>Open Street Map Entity</th><td>Wikidata</td></tr>
-<tr><td>Amenity</td><td></td><td><a href="https://wiki.openstreetmap.org/wiki/Key:amenity">yes</a></td><td><a href="https://www.wikidata.org/wiki/Q13226383"</a></td></tr>
+<tr><th align="left">Key</th><td>Amenity</td></tr>
+<tr><th align="left">Description</th><td></td></tr>
+<tr><th align="left">Open Street Map</th><td><a href="https://wiki.openstreetmap.org/wiki/Key:amenity">yes</a></td></tr>
+<tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Q13226383"</a> </td></tr>
+<tr><th align="left">Typical Values</th><td>[Library](./Mapping-ontology.md#library)  </td></tr>
 </table>
 
-## Values
 
+
+
+## Values
+The following Values..
+
+
+### Library
 <table>
-<tr><th>Value Name</th><th>Description</th><th>Open Street Map Entity</th>Wikidata</tr>
-<tr>library<td></td><td></td><td><a href="https://wiki.openstreetmap.org/wiki/Key:amenity">yes</a></td><td></td></tr>
-<tr><a href="mapont/university.md">university</a><td></td><td></td><td><a href="https://wiki.openstreetmap.org/wiki/Key:amenity">yes</a></td><a href="https://www.wikidata.org/wiki/Q3918"> </a><td></td></tr>
+<tr><th align="left">Value</th><td>Library</td></tr>
+<tr><th align="left">Description</th><td></td></tr>
+<tr><th align="left">Open Street Map</th><td><a href="https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dlibrary">yes</a></td></tr>
+<tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Q13226383"</a> </td></tr>
 </table>
