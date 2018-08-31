@@ -22,7 +22,7 @@ The HE service point ontology is based upon [OpenStreetMap tags](https://wiki.op
 <tr><th align="left">label</th><td>University</td></tr>
 <tr><th align="left">Description</th><td>Academic institution for further education</td></tr>
 <tr><th align="left">Open Street Tag ⟨key = value⟩</th><td><a href="https://wiki.openstreetmap.org/wiki/Tag:amenity%3Duniversity">yes</a></td></tr>
-<tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Q3918"></a> </td></tr>
+<tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Q3918">Q3918</a> </td></tr>
 </table>
 
 ### Library
@@ -30,5 +30,5 @@ The HE service point ontology is based upon [OpenStreetMap tags](https://wiki.op
 <tr><th align="left">label</th><td>Library</td></tr>
 <tr><th align="left">Description</th>Organized collection of resources<td></td></tr>
 <tr><th align="left">Open Street Map</th><td><a href="https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dlibrary">yes</a></td></tr>
-<tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Q13226383"</a> </td></tr>
+<tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Q13226383">Q13226383</a> </td></tr>
 </table>
