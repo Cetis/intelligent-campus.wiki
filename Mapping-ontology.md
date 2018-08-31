@@ -1,7 +1,16 @@
 # HE Service Point Mapping Ontology 
 
+## Development notes and idea
+
+- I have really struggled to work out what to do in the time, a full machine readable ontology isn't really a days job nor should it be, settled on a human readable stab of used Service Points
+- This should be the repo and not the wiki as it is sucject to change/ evolving ontology
+- There is no quick win in implementing OSM, Southampton's approach is not  
+- Ontology is split into properties and items, properties can relate to OSM keys and items can related to tags (keys and values), this also maps onto wikidata's use of entitys
+- Cambridge spent a lot of time in this space and I am following a lot of their best practices to build the ontology
+- Currently it is just in tables, what should a machine readable format look like? Is it even sustainable in tables.
+
 ## Rationale
-The HE service point ontology is based upon [OpenStreetMap tags](https://wiki.openstreetmap.org/wiki/Tags) and where possible a link to an Open Street Map key:value pair (tag) will be supplied. Where there is no Open Street Map key pair, a wikidata entry will be provided.
+The HE service point ontology is based upon [OpenStreetMap tags](https://wiki.openstreetmap.org/wiki/Tags) and where possible a link to an Open Street Map key (typically for properties in the vocab) OR key:value pair (typically for items in the vocab) will be supplied. Where there is no suitable Open Street Map key or keypair pair, a wikidata entry will be provided.
 
 ### Universities using OSM
 
@@ -14,21 +23,58 @@ The HE service point ontology is based upon [OpenStreetMap tags](https://wiki.op
 </table>
 
 
-## Vocab
+## Property Entities
 
+### Operator
 
-### University
 <table>
-<tr><th align="left">label</th><td>University</td></tr>
-<tr><th align="left">Description</th><td>Academic institution for further education</td></tr>
-<tr><th align="left">Open Street Tag ⟨key = value⟩</th><td><a href="https://wiki.openstreetmap.org/wiki/Tag:amenity%3Duniversity">yes</a></td></tr>
-<tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Q3918">Q3918</a> </td></tr>
+<tr><th align="left">label</th><td> Operator</td></tr>
+<tr><th align="left">Description</th><td>Organisation that operates the facility or service</td></tr>
+<tr><th align="left">Usage Note</th><td>May be same as name, or name may store campus or site name</td></tr>
+<tr><th align="left">Open Street Key</th><td><a href="https://wiki.openstreetmap.org/wiki/Key:operator"> ⟨key⟩</a></td></tr>
+<tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Property:P137">P137</a> </td></tr>
 </table>
+
+Example:
+'''
+operator=University of Jisc
+name=Manchester Campus (University of Jisc)
+'''
+
+### Name
+
+<table>
+<tr><th align="left">label</th><td> Name</td></tr>
+<tr><th align="left">Description</th><td> Noun that refers to entity</td></tr>
+<tr><th align="left">Usage Note</th><td>May be same as Operator</td></tr>
+<tr><th align="left">Open Street Key</th><td><a href="https://wiki.openstreetmap.org/wiki/Key:name"> ⟨key⟩</a></td></tr>
+<tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Q147276">Q147276</a> </td></tr>
+</table>
+
+Example:
+'''
+operator=University of Jisc
+name=Manchester Campus (University of Jisc)
+'''
+
+## Item Entities
 
 ### Library
 <table>
 <tr><th align="left">label</th><td>Library</td></tr>
 <tr><th align="left">Description</th><td>Organised collection of resources</td></tr>
-<tr><th align="left">Open Street Map</th><td><a href="https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dlibrary">yes</a></td></tr>
+<tr><th align="left">Open Street Tag</th><td><a href="https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dlibrary"> ⟨key = value⟩</a></td></tr>
 <tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Q13226383">Q13226383</a> </td></tr>
 </table>
+
+Example
+
+### University
+<table>
+<tr><th align="left">label</th><td>University</td></tr>
+<tr><th align="left">Description</th><td>Academic institution for further education</td></tr>
+<tr><th align="left">Open Street Tag</th><td><a href="https://wiki.openstreetmap.org/wiki/Tag:amenity%3Duniversity">⟨key = value⟩</a></td></tr>
+<tr><th align="left">Wikidata</th><td> <a href="https://www.wikidata.org/wiki/Q3918">Q3918</a> </td></tr>
+</table>
+
+Example
