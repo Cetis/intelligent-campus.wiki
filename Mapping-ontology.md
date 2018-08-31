@@ -36,10 +36,10 @@ The HE service point ontology is based upon [OpenStreetMap tags](https://wiki.op
 </table>
 
 Example:
-'''
+```
 operator=University of Jisc
 name=Manchester Campus (University of Jisc)
-'''
+```
 
 ### Name
 
@@ -52,10 +52,10 @@ name=Manchester Campus (University of Jisc)
 </table>
 
 Example:
-'''
+``` 
 operator=University of Jisc
 name=Manchester Campus (University of Jisc)
-'''
+```
 
 ## Item Entities
 
