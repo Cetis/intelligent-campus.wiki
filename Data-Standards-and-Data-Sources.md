@@ -1,3 +1,9 @@
+# Environmental Sensor Data
+
+In our Use Cases, "environmental sensor data" means data collected from sensors in rooms and buildings that relate to temperature, humidity, sound, light, carbon dioxide and similar characteristics. Occupancy may also be considered here, as it uses room-based sensors; however, the technologies for occupancy are very varied (motion capture, infra-red, CCTV, and so on), so may have to be pulled out and considered separately.
+
+In the future, ....
+
 # Mapping Models
 
 Data formats supporting maps, particularly maps external to buildings.
