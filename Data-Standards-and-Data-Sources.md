@@ -4,7 +4,7 @@ In our Use Cases, "environmental sensor data" means data collected from sensors 
 
 In the future, there may be scope to adopt relevant parts of BIM Level 3, but this only exists at present as a concept, not a model.
 
-Our present Environmental Sensor Data model describes a generic way to collect sensor data that can be linked, via Intelligent Campus geographical data, to timetabling and booking data. As the timetabling and booking data contains data about modules and courses, we can then link through to the full panoply of Learning Data Hub data.
+Our present Environmental Sensor Data model describes a generic way to collect sensor data that can be linked, via Intelligent Campus geographical data, to timetabling and booking data. As the timetabling and booking data contains data about modules and courses, we can then link through to the full panoply of data in the Learning Data Hub.
 
 # Mapping Models
 
