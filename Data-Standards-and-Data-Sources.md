@@ -4,7 +4,14 @@ In our Use Cases, "environmental sensor data" means data collected from sensors 
 
 In the future, there may be scope to adopt relevant parts of BIM Level 3, but this only exists at present as a concept, not a model.
 
-Our present Environmental Sensor Data model describes a generic way to collect sensor data that can be linked, via Intelligent Campus geographical data, to timetabling and booking data. As the timetabling and booking data contains data about modules and courses, we can then link through to the full panoply of data in the Learning Data Hub.
+Our present [Environmental Sensor Data model](https://github.com/Cetis/intelligent-campus/tree/master/sensors) describes a generic way to collect sensor data that can be linked, via [Intelligent Campus geographical data](https://github.com/Cetis/intelligent-campus/tree/master/udd), to timetabling and booking data. As the timetabling and booking data contains data about modules and courses, we can then link through to the full panoply of data in the Learning Data Hub.
+
+## Open Geospatial Consortium SensorML
+
+"The primary focus of the [Sensor Model Language (SensorML)](https://portal.opengeospatial.org/files/?artifact_id=55939) is to provide a robust and semantically-tied means of defining processes and processing components associated with the measurement and post-measurement transformation of observations. This includes sensors and actuators as well as computational processes applied pre- and postmeasurement.
+The main objective is to enable interoperability, first at the syntactic level and later at the semantic level (by using ontologies and semantic mediation), so that sensors and processes can be better understood by machines, utilized automatically in complex workflows, and easily shared between intelligent sensor web nodes...
+This standard defines conceptual models and an XML implementation of these models for describing non-physical and physical processes surrounding the act of measurement and subsequent processing of observations. The conceptual models are described using UML while the implementation is described using the XML Schema language and Schematron. It is envisioned that OWL (Web Ontology Language) and RDF (Resource Description Framework) versions could also be generated from the models if deemed
+useful and desired."
 
 # Mapping Models
 
