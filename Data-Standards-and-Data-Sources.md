@@ -11,7 +11,7 @@ Our present [Environmental Sensor Data model](https://github.com/Cetis/intellige
 "The primary focus of the [Sensor Model Language (SensorML)](https://portal.opengeospatial.org/files/?artifact_id=55939) is to provide a robust and semantically-tied means of defining processes and processing components associated with the measurement and post-measurement transformation of observations. This includes sensors and actuators as well as computational processes applied pre- and postmeasurement.
 The main objective is to enable interoperability, first at the syntactic level and later at the semantic level (by using ontologies and semantic mediation), so that sensors and processes can be better understood by machines, utilized automatically in complex workflows, and easily shared between intelligent sensor web nodes...
 This standard defines conceptual models and an XML implementation of these models for describing non-physical and physical processes surrounding the act of measurement and subsequent processing of observations. The conceptual models are described using UML while the implementation is described using the XML Schema language and Schematron. It is envisioned that OWL (Web Ontology Language) and RDF (Resource Description Framework) versions could also be generated from the models if deemed
-useful and desired."
+useful and desired." _extracts from the standard_
 
 # Mapping Models
 
