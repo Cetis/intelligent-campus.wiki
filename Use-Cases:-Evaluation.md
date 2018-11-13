@@ -4,6 +4,7 @@
 * [What do you mean all the rooms are booked?](./Use-Cases:-Evaluation#What_do_you_mean_all_the_rooms_are_booked)
 * [Nudge Me](./Use-Cases:-Evaluation#nudge_me)
 * [Intelligent Spaces for learning](./Use-Cases:-Evaluation#intelligent_spaces_for_learning)
+* [I think I know the way!](./Use-Cases:-Evaluation#I_think_I_know_the_way)
 
 <a name="Ensuring_wellbeing"></a>
 ### Ensuring wellbeing
@@ -137,6 +138,31 @@ Functionality could be split into three areas.
 <li>Occupancy</li>
 </ul>
 </td></tr>
+</table>
+
+<a name="I_think_I_know_the_way"></a>
+### I think I know the way!
+<table>
+<tr><td align="left">URL</td><td>https://intelligentcampus.jiscinvolve.org/wp/2017/05/30/i-think-i-know-the-way/</td></tr>
+<tr><td align="left">Functionality</td><td>The core functionality is creating enhanced campus maps. Smart maps enhanced by technology could work with classroom timetabling, campus events data and space usage data to give an intelligent real time map.</td></tr>
+<tr><td align="left">Use Case Examples</td><td>
+
+**Real world**
+
+**Integration with mapping services**: As well as providing internal floor plans of buildings, institutions such as Warwick, York, Manchester and Edinburgh Universities are integrating mapping services such as Google maps to use  functionality it provides such as street view, public services and transport. Filtering systems on these services allow filter to show facilities such as catering, accommodation, shops and cash machines.
+
+**Energy Usage Maps**: The University of Santa Barbara also adds layers and filters energy rating for every building. 
+Machine Readable mapping data: Southampton University has released its mapping data is through the University's open data services in a machine readable format
+
+**Potential**
+
+**Real time congestion calculation**: Real time location of users gives congestion calculations for areas of the maps
+**Best routes**: Fasted calculated routes can take into account congestion data, as well as things such as weather, for example, suggesting a student can take the longer but more sheltered route during a rainy day
+**Useful signation**: Students or visitors are given additional signage to events or locations they may be interested in. Calendar of events can be integrated in to the maps so that events are signposted on the day that they take place.
+**Accessibility**: Additional routes to locations taking into account facilities such as wheelchair access based on user disability needs
+**Resource Usage**: Find routes to available resources such as a workstation or a seat in the library that is currently unoccupied
+**Two way communication**: Academic departments can be made aware of students on campus and their location.</td></tr>
+<tr><td align="left">Measures and notes</td><td> </td></tr>
 </table>
 
 ## 2.0 Blank Template
