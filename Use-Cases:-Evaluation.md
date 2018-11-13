@@ -19,6 +19,7 @@
 * [Finding your way](./Use-Cases:-Evaluation#finding_your_way)
 * [How are we doing?](./Use-Cases:-Evaluation#how_are_we_doing)
 * [I know what’s good for you](./Use-Cases:-Evaluation#I_know_whats_good_for_you)
+* [I’m sorry that's my seat!](./Use-Cases:-Evaluation#Im_sorry_thats_my_seat)
 
 <a name="Ensuring_wellbeing"></a>
 ### Ensuring wellbeing
@@ -640,6 +641,19 @@ Use **Unstructured Feedback** and **Structured Feedback** to determine whether t
 Use **Student Location** combined with **Student Preferences** to create tailored **Wayfinding Algorithm** results that meet health objectives.
 
 Use **Physical Wellbeing** sensors and **Student Preferences** to create **Targeted Offers**.
+</td></tr>
+</table>
+
+<a name="Im_sorry_thats_my_seat"></a>
+### I’m sorry that's my seat!
+<table>
+<tr><td align="left">URL</td><td>https://intelligentcampus.jiscinvolve.org/wp/2017/03/06/im-sorry-thats-my-seat/</td></tr>
+<tr><td align="left">Functionality</td><td>
+
+**Availability**: Informing learners about availability and capacity of learning spaces in the library or other resources, even how busy cafes are, based not just on booking information but also live data, and predictive analytics to indicate likely busy times.</td></tr>
+<tr><td align="left">Use Case Examples</td><td> </td></tr>
+<tr><td align="left">Measures and notes</td><td>
+Combine **occupancy** and possibly **traffic **measures with **predictive analytics** to offer both live and predicted availability of a resource. Use **student location** with a **wayfinding algorithm** to suggest alternatives.
 </td></tr>
 </table>
 
