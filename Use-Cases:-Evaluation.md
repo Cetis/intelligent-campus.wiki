@@ -14,6 +14,7 @@
 * [I recognise you…](./Use-Cases:-Evaluation#I_recognise_you)
 * [In the city there’s a thousand faces, all shining bright](./Use-Cases:-Evaluation#In_the_city_theres_a_thousand_faces_all_shining_bright)
 * [Location, Location, Education](./Use-Cases:-Evaluation#location_location_education)
+* [There’s no room!](./Use-Cases:-Evaluation#theres_no_room)
 
 <a name="Ensuring_wellbeing"></a>
 ### Ensuring wellbeing
@@ -477,6 +478,40 @@ Augmented reality:
 <li>Personal preferences</li></ul>
 </td></tr>
 </table>
+
+<a name="theres_no_room"></a>
+### There’s no room!
+<table>
+<tr><td align="left">URL</td><td>https://intelligentcampus.jiscinvolve.org/wp/2017/07/13/theres-no-room/</td></tr>
+<tr><td align="left">Functionality</td><td>
+
+The core functionality is:
+
+* Measuring demand for space for independent and group study (typically library, but others too, such as computer labs) over time
+
+* Measuring availability of space for independent and group study over time
+
+* Analysis of the information
+* Supply of processed information to students via apps both in realtime and visualisation of historical data (for peaks and troughs)
+</td></tr>
+<tr><td align="left">Use Case Examples</td><td>
+
+**Real World**
+
+**Current examples (unspecified)**: manual and automated utilisation measures for self-assessment reports and proposals for expansion. Few realtime usages or presentation to students. Some through Google or library web pages.
+
+**Potential**
+
+Unspecified
+</td></tr>
+<tr><td align="left">Measures and notes</td><td>
+<ul><li>Structured feedback</li>
+<li>Student Location</li>
+<li>Traffic Monitoring</li>
+<li>Occupancy</li></ul>
+</td></tr>
+</table>
+
 
 ## 2.0 Blank Template
 
