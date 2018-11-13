@@ -109,3 +109,11 @@ More information here: http://www.bacnet.org/Bibliography/ES-7-96/ES-7-96.htm
 Modbus RTU is another common standard; but this is very low-level.
 
 Proprietary interfaces include Trend BEMS Protocol and LonWorks LON Protocol; many other manufacturers have their own proprietary interfaces.
+
+# APIs
+
+Wattsense is an example of an API layer over the top of BMS controllers and sensors:
+
+https://api.wattsense.com/
+
+This abstracts over ModBus and BACNet devices with a REST API; this provides methods to get the properties of a sensor with a given ID for a specified time range.
