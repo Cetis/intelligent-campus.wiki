@@ -151,8 +151,9 @@ Functionality could be split into three areas.
 
 **Integration with mapping services**: As well as providing internal floor plans of buildings, institutions such as Warwick, York, Manchester and Edinburgh Universities are integrating mapping services such as Google maps to use  functionality it provides such as street view, public services and transport. Filtering systems on these services allow filter to show facilities such as catering, accommodation, shops and cash machines.
 
-**Energy Usage Maps**: The University of Santa Barbara also adds layers and filters energy rating for every building. 
-Machine Readable mapping data: Southampton University has released its mapping data is through the University's open data services in a machine readable format
+**Energy Usage Maps**: The University of Santa Barbara also adds layers and filters energy rating for every building.
+
+**Machine Readable mapping data**: Southampton University has released its mapping data is through the University's open data services in a machine readable format
 
 **Potential**
 
