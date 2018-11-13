@@ -527,7 +527,7 @@ _Universities have large numbers of buildings of varying ages and conditions, sp
 
 **Adaptive facilities**: Using the occupancy of buildings and rooms to adjust heating, lighting, ventilation etc.
 
-**Predictive facilities**: Using the weather conditions and predicted **occupancy **of the room (e.g. by **traffic monitoring**); perhaps dynamic temperature that takes account of people coming in from the cold and then warming up as they adjust, or getting colder as they sit still. Predicting the conditions for the following day, setting heating and lighting accordingly ; informing room users of the conditions, or even what part of the room is warmer or colder.
+**Predictive facilities**: Using the weather conditions and predicted **occupancy** of the room (e.g. by **traffic monitoring**); perhaps dynamic temperature that takes account of people coming in from the cold and then warming up as they adjust, or getting colder as they sit still. Predicting the conditions for the following day, setting heating and lighting accordingly ; informing room users of the conditions, or even what part of the room is warmer or colder.
 
 **Adaptive energy use**: Using the real time cost of **energy usage**, taking advantage of cheaper energy at different times
 
