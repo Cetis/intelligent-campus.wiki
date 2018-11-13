@@ -17,6 +17,7 @@
 * [There’s no room!](./Use-Cases:-Evaluation#theres_no_room)
 * [Building Analytics](./Use-Cases:-Evaluation#building_analytics)
 * [Finding your way](./Use-Cases:-Evaluation#finding_your_way)
+* [How are we doing?](./Use-Cases:-Evaluation#how_are_we_doing)
 
 <a name="Ensuring_wellbeing"></a>
 ### Ensuring wellbeing
@@ -570,6 +571,47 @@ A beacon-based positioning system enables an augmented reality wayfinding tool
 <tr><td align="left">Measures and notes</td><td>
 <ul><li>Utilisation</li>
 <li>Occupancy</li></ul>
+</td></tr>
+</table>
+
+<a name="how_are_we_doing"></a>
+### How are we doing?
+<table>
+<tr><td align="left">URL</td><td>
+https://intelligentcampus.jiscinvolve.org/wp/2017/10/19/how-are-we-doing/
+</td></tr>
+<tr><td align="left">Functionality</td><td>
+
+The core functionality is to obtain feedback on the IC itself, specifically:
+
+* The quality of the facilities, the buildings, campus environment etc.
+
+* The availability of facilities. Is it too crowded? When are the busy times? Are they in the right place?
+* Is the campus user friendly and enjoyable?
+* Do they feel safe on campus? Is the lighting adequate? Is help readily available?
+* Are there problems and issues that need addressing?
+* What do they like about the campus and what could be improved?
+* What was their experience today, or even right now, on campus?
+</td></tr>
+<tr><td align="left">Use Case Examples</td><td>
+
+**Happy Sheet**: Capture of unstructured feedback with natural language processing. 
+
+**Make Me Smile**: Emoticon-based satisfaction capture using dedicated button bars.
+
+**Power of the Touch**: Touchscreen-based structured feedback.
+
+**Mobile Feedback**: Mobile-based structured feedback.
+
+**Being Sociable**: Passive social media capture of unstructured feedback
+
+**We Know What You’re Thinking**: Sentiment/Emotion recognition
+
+**The “Internet of Things” is watching**: Derived cues from other behaviour</td></tr>
+<tr><td align="left">Measures and notes</td><td>
+<ul><li>Unstructured feedback</li>
+<li>Structured feedback</li>
+<li>Sentiment/Emotion</li></ul>
 </td></tr>
 </table>
 
