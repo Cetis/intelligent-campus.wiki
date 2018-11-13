@@ -275,6 +275,26 @@ Connecting accessibility apps with classroom facilities
 </td></tr>
 </table>
 
+<a name="do_you_need_help"></a>
+### Do you need help?
+<table>
+<tr><td align="left">URL</td><td> </td></tr>
+<tr><td align="left">Functionality</td><td> </td></tr>
+<tr><td align="left">Use Case Examples</td><td> </td></tr>
+<tr><td align="left">Measures and notes</td><td>
+<ul><li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li></ul>
+</td></tr>
+</table>
+
 ## 2.0 Blank Template
 
 <a name=""></a>
