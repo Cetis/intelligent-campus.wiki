@@ -20,6 +20,7 @@
 * [How are we doing?](./Use-Cases:-Evaluation#how_are_we_doing)
 * [I know what’s good for you](./Use-Cases:-Evaluation#I_know_whats_good_for_you)
 * [I’m sorry that's my seat!](./Use-Cases:-Evaluation#Im_sorry_thats_my_seat)
+* [If the walls could talk](./Use-Cases:-Evaluation#if_the_walls_could_talk)
 
 <a name="Ensuring_wellbeing"></a>
 ### Ensuring wellbeing
@@ -655,6 +656,20 @@ Use **Physical Wellbeing** sensors and **Student Preferences** to create **Targe
 <tr><td align="left">Measures and notes</td><td>
 
 Combine **occupancy** and possibly **traffic** measures with **predictive analytics** to offer both live and predicted availability of a resource. Use **student location** with a **wayfinding algorithm** to suggest alternatives.
+</td></tr>
+</table>
+
+<a name="if_the_walls_could_talk"></a>
+### If the walls could talk
+<table>
+<tr><td align="left">URL</td><td>https://intelligentcampus.jiscinvolve.org/wp/2017/05/03/if-the-walls-could-talk/</td></tr>
+<tr><td align="left">Functionality</td><td>
+
+**Space utilisation and learning effectiveness**: Could we use data gathered from teachers and students, as well as space usage, to inform and improve teaching and learning? Could we also identify spaces that are generally poor for learning regardless of what courses use them?</td></tr>
+<tr><td align="left">Use Case Examples</td><td> </td></tr>
+<tr><td align="left">Measures and notes</td><td>
+
+Combine information about **occupancy**, **environment monitoring**, **sentiment/emotion**, **unstructured feedback**, **structured feedback**, **environment accessibility** and **student preferences**; use **learning analytics algorithms** to create better choices of teaching locations for specific outcomes for a given cohort and lecturer; similarly, use the same algorithms to identify how effective spaces are in general across courses - are there some particularly effective spaces?
 </td></tr>
 </table>
 
