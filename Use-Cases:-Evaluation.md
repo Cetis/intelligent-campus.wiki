@@ -653,7 +653,8 @@ Use **Physical Wellbeing** sensors and **Student Preferences** to create **Targe
 **Availability**: Informing learners about availability and capacity of learning spaces in the library or other resources, even how busy cafes are, based not just on booking information but also live data, and predictive analytics to indicate likely busy times.</td></tr>
 <tr><td align="left">Use Case Examples</td><td> </td></tr>
 <tr><td align="left">Measures and notes</td><td>
-Combine **occupancy** and possibly **traffic **measures with **predictive analytics** to offer both live and predicted availability of a resource. Use **student location** with a **wayfinding algorithm** to suggest alternatives.
+
+Combine **occupancy** and possibly **traffic** measures with **predictive analytics** to offer both live and predicted availability of a resource. Use **student location** with a **wayfinding algorithm** to suggest alternatives.
 </td></tr>
 </table>
 
