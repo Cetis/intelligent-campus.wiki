@@ -11,7 +11,7 @@
 * [Do you need help?](./Use-Cases:-Evaluation#do_you_need_help)
 * [Going Mobile](./Use-Cases:-Evaluation#going_mobile)
 * [I didn’t know I needed to ask](./Use-Cases:-Evaluation#I_didnt_know_I_needed_to_ask)
-
+* [I recognise you…](./Use-Cases:-Evaluation#I_recognise_you)
 
 <a name="Ensuring_wellbeing"></a>
 ### Ensuring wellbeing
@@ -361,6 +361,31 @@ The core functionality is:
 <tr><td align="left">Measures and notes</td><td>
 <ul><li>Formal Assessments</li>
 <li>Student Location</li></ul>
+</td></tr>
+</table>
+
+<a name="I_recognise_you"></a>
+### I recognise you…
+<table>
+<tr><td align="left">URL</td><td>https://intelligentcampus.jiscinvolve.org/wp/2017/05/28/i-recognise-you/</td></tr>
+<tr><td align="left">Functionality</td><td>
+The core functionality is
+
+* Monitoring attendance with facial recognition
+</td></tr>
+<tr><td align="left">Use Case Examples</td><td>
+
+**Real World**
+
+**Henan Uni and Minjiang Uni in China**: both have implemented pilot systems (Henan reports 100% attendance when used). (not in UK)
+
+**Potential**
+
+**HEPs in UK could implement**
+</td></tr>
+<tr><td align="left">Measures and notes</td><td>
+<ul><li>Sentiment/Emotion</li>
+<li>Physical Well Being</li></ul>
 </td></tr>
 </table>
 
