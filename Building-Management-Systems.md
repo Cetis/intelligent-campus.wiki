@@ -39,4 +39,4 @@ BMS systems have been around in some form for a long time; there are numerous lo
 
 Modbus RTU is another common standard; again this is very low-level.
 
-Proprietary interfaces include Trend BEMS Protocol; many other manufacturers have their own proprietary interfaces.
+Proprietary interfaces include Trend BEMS Protocol and LonWorks LON Protocol; many other manufacturers have their own proprietary interfaces.
