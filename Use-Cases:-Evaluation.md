@@ -21,6 +21,7 @@
 * [I know what’s good for you](./Use-Cases:-Evaluation#I_know_whats_good_for_you)
 * [I’m sorry that's my seat!](./Use-Cases:-Evaluation#Im_sorry_thats_my_seat)
 * [If the walls could talk](./Use-Cases:-Evaluation#if_the_walls_could_talk)
+* [Smart Research](./Use-Cases:-Evaluation#smart_research)
 
 <a name="Ensuring_wellbeing"></a>
 ### Ensuring wellbeing
@@ -670,6 +671,23 @@ Combine **occupancy** and possibly **traffic** measures with **predictive analyt
 <tr><td align="left">Measures and notes</td><td>
 
 Combine information about **occupancy**, **environment monitoring**, **sentiment/emotion**, **unstructured feedback**, **structured feedback**, **environment accessibility** and **student preferences**; use **learning analytics algorithms** to create better choices of teaching locations for specific outcomes for a given cohort and lecturer; similarly, use the same algorithms to identify how effective spaces are in general across courses - are there some particularly effective spaces?
+</td></tr>
+</table>
+
+<a name="smart_research"></a>
+### Smart Research
+<table>
+<tr><td align="left">URL</td><td>https://intelligentcampus.jiscinvolve.org/wp/2017/05/28/smart-research-on-the-intelligent-campus/</td></tr>
+<tr><td align="left">Functionality</td><td>
+
+**Connected research equipment**: There are already instances of the use of the Internet of Things in the research lab.  For example, freezers used by the evolutionary-biology laboratory at Harvard University, holding  valuable samples, are internet connected and able to message researchers, who may not be on campus, on their current status.
+
+**Using the IC as a research tool**: Using the whole campus for research, providing researchers with access to sensors and data. For example, the Twente Living Campus experiments.
+
+This potentially uses all measures in the ontology.
+</td></tr>
+<tr><td align="left">Use Case Examples</td><td> </td></tr>
+<tr><td align="left">Measures and notes</td><td>
 </td></tr>
 </table>
 
