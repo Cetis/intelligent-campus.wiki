@@ -12,6 +12,7 @@
 * [Going Mobile](./Use-Cases:-Evaluation#going_mobile)
 * [I didn’t know I needed to ask](./Use-Cases:-Evaluation#I_didnt_know_I_needed_to_ask)
 * [I recognise you…](./Use-Cases:-Evaluation#I_recognise_you)
+* [In the city there’s a thousand faces, all shining bright](./Use-Cases:-Evaluation#In_the_city_theres_a_thousand_faces_all_shining_bright)
 
 <a name="Ensuring_wellbeing"></a>
 ### Ensuring wellbeing
@@ -388,6 +389,42 @@ The core functionality is
 <li>Physical Well Being</li></ul>
 </td></tr>
 </table>
+
+<a name="In_the_city_theres_a_thousand_faces_all_shining_bright"></a>
+### In the city there’s a thousand faces, all shining bright
+<table>
+<tr><td align="left">URL</td><td>https://intelligentcampus.jiscinvolve.org/wp/2017/06/12/in-the-city-theres-a-thousand-faces-all-shining-bright/</td></tr>
+<tr><td align="left">Functionality</td><td>
+The core functionality is:
+
+* Integration of data about traffic (students and staff) in relation to campus and city; real-time information to students and staff
+
+* Exchange of data on energy, water use, transport, and so on
+
+* Use of data for tailored and personalised student apps - eg travel, leisure, wellbeing info
+
+* Use of data for planning
+
+* Intelligent campus as testbed for smart city
+</td></tr>
+<tr><td align="left">Use Case Examples</td><td>
+
+**Real World**
+
+**Newcastle Uni CITS (Cooperative Intelligent Transport System)**: control of critical route buses by digital technology in relation to student and staff traffic flows. Improvements to congestion, journeys, safety for cyclists, pollution >> driverless vehicles.
+
+**Microgrids**: Uni of California (and others) using own energy sources for microgrids. Also testbeds for use in smart city.
+
+**Potential**
+
+**Milton Keynes, MK:Smart**: OU and Bedfordshire Uni supply data to and receive from the MK Data Hub. Could be used for apps.</td></tr>
+<tr><td align="left">Measures and notes</td><td>
+<ul><li>Student Location</li>
+<li>Traffic Monitoring</li>
+<li>Energy Use</li></ul>
+</td></tr>
+</table>
+
 
 ## 2.0 Blank Template
 
