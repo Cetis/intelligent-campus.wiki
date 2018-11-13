@@ -7,6 +7,7 @@
 * [I think I know the way!](./Use-Cases:-Evaluation#I_think_I_know_the_way)
 * [I know how youre feeling](./Use-Cases:-Evaluation#I_know_how_youre_feeling)
 * [Hey Siri, what do I need to learn?](./Use-Cases:-Evaluation#hey_siri_what_do_I_need_to_learn)
+* [Adapting to needs – intelligent accessibility](./Use-Cases:-Evaluation#adapting_to_needs_intelligent_accessibility)
 
 <a name="Ensuring_wellbeing"></a>
 ### Ensuring wellbeing
@@ -235,6 +236,43 @@ The core functionality is to a provide natural language processing AI that allow
 </td></tr>
 </table>
 
+<a name="adapting_to_needs_intelligent_accessibility"></a>
+### Adapting to needs – intelligent accessibility
+<table>
+<tr><td align="left">URL</td><td>https://intelligentcampus.jiscinvolve.org/wp/2017/10/09/adapting-to-needs-intelligent-accessibility/</td></tr>
+<tr><td align="left">Functionality</td><td>
+The core functionality is to address increasing demand for services from an increasing number of students with disabilities, by using intelligent solutions across campus to improve the student experience, encourage participation and improve outcomes.
+
+* Apps on smart phones, and similar
+* Adaptive learning environments and devices
+* Mapping and route finding
+* Personal communication tools
+* Intelligent campus as integrator of these.
+
+</td></tr>
+<tr><td align="left">Use Case Examples</td><td>
+
+**Real World**
+
+**Lecture theatre adaptation**: adopting different lighting settings or activating special access features, triggered by the arrival of a student
+
+**Content storage for cross-platform distribution**: automatically storing content from the lecture, shared and translated into multiple formats, available on platforms that are accessed by a variety of different devices
+
+**Structured delivery of learning at student’s own pace**
+
+**Potential**
+
+**Integration of personal learning profiles**: automatically incorporating personal profiles of learning styles, preferences and special considerations into teaching and learning activities
+
+**Integration of communication interfaces**: for example, speech-text conversion
+Connecting accessibility apps with classroom facilities
+</td></tr>
+<tr><td align="left">Measures and notes</td><td>
+<ul><li>Student Location</li>
+<li>Assessment of needs of students with disabilities</li>
+</ul>
+</td></tr>
+</table>
 
 ## 2.0 Blank Template
 
