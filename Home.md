@@ -2,7 +2,7 @@
 
 This wiki describes the work that Cetis is carrying out to support [Jisc's Intelligent Campus R&D project](https://www.jisc.ac.uk/rd/projects/intelligent-campus), researching the use of data to inform future campus developments.
 
-Our investigations are based on a range of [intelligent campus use cases](https://intelligentcampus.jiscinvolve.org/wp/use-cases/) developed by Jisc. An important context of the project is that requirements are based on [Jisc's successful Learning Analytics Service](https://www.jisc.ac.uk/learning-analytics), including its exising repository of student data, the [Learning Data Hub](https://docs.analytics.alpha.jisc.ac.uk/docs/learning-data-hub/Home).
+Our investigations are based on a range of [intelligent campus use cases](https://intelligentcampus.jiscinvolve.org/wp/use-cases/) developed by Jisc. An important context of the project is that requirements are based on Jisc's successful [Learning Analytics Service](https://www.jisc.ac.uk/learning-analytics), including its exising repository of student data, the [Learning Data Hub](https://docs.analytics.alpha.jisc.ac.uk/docs/learning-data-hub/Home).
 
 The main output of our work is an [intelligent campus data specification](https://github.com/Cetis/intelligent-campus), which forms the main Github repository. Implementers and technical staff may wish to delve into the technical details, and we would welcome contributions to the Github repository. You can raise issues on the [Github issue tracker](https://github.com/Cetis/intelligent-campus/issues). 
 
