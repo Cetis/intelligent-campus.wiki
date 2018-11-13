@@ -16,6 +16,7 @@
 * [Location, Location, Education](./Use-Cases:-Evaluation#location_location_education)
 * [There’s no room!](./Use-Cases:-Evaluation#theres_no_room)
 * [Building Analytics](./Use-Cases:-Evaluation#building_analytics)
+* [Finding your way](./Use-Cases:-Evaluation#finding_your_way)
 
 <a name="Ensuring_wellbeing"></a>
 ### Ensuring wellbeing
@@ -544,6 +545,31 @@ _Universities have large numbers of buildings of varying ages and conditions, sp
 <li>Wear and Usage</li>
 <li>Structured Feedback</li>
 <li>Unstructured Feedback</li></ul>
+</td></tr>
+</table>
+
+<a name="finding_your_way"></a>
+### Finding your way
+<table>
+<tr><td align="left">URL</td><td>https://intelligentcampus.jiscinvolve.org/wp/2017/10/12/finding-your-way/</td></tr>
+<tr><td align="left">Functionality</td><td>
+This use case is principally concerned with assisted wayfinding.
+
+_Digital maps and records of buildings and facilities could be combined with knowledge of the user’s location to provide information on routes, timings and facilities. Their mobile device could tell students (and staff) where the closest free work station, desk, or collaboration area is as they move around campus._
+</td></tr>
+<tr><td align="left">Use Case Examples</td><td>
+
+Real-time information about parking spaces is used to control digital signage and a diagram showing the allocated parking space is shown to the user.
+
+Updating names and locations in the digital directory is immediately reflected on screens and signage.
+
+Wayfinding solutions to provide information on key aspects such as waiting times at queues.
+
+A beacon-based positioning system enables an augmented reality wayfinding tool
+</td></tr>
+<tr><td align="left">Measures and notes</td><td>
+<ul><li>Utilisation</li>
+<li>Occupancy</li></ul>
 </td></tr>
 </table>
 
