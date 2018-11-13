@@ -1,6 +1,7 @@
 ## Table of Contents
 
 * [Ensuring wellbeing](./Use-Cases:-Evaluation#Ensuring_wellbeing)
+* [What do you mean all the rooms are booked?](./Use-Cases:-Evaluation#What_do_you_mean_all_the_rooms_are_booked)
 
 <a name="Ensuring_wellbeing"></a>
 ### Ensuring wellbeing
