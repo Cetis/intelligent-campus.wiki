@@ -13,7 +13,6 @@ The wiki contains:
 - [Evaluation of the Jisc use cases](https://github.com/Cetis/intelligent-campus/wiki/Use-Cases)
 - [Existing algorithms used to process relevant data](https://github.com/Cetis/intelligent-campus/wiki/Algorithms-Catalogue)
 - [External data standards and data sources used](https://github.com/Cetis/intelligent-campus/wiki/Data-Standards-and-Data-Sources)
-- [Proposed classification of "Higher Education Service Points" for use on maps](https://github.com/Cetis/intelligent-campus/wiki/Mapping-ontology)
 - [Catalogue of the types of measures or feedback used to quantify or describe situations relevant to intelligent campus data](https://github.com/Cetis/intelligent-campus/wiki/Measures-Catalogue)
 - [Capability model allowing a quick assessment of the maturity of a provider's campus location data](https://github.com/Cetis/intelligent-campus/wiki/Campus-location-data-capability)
 
