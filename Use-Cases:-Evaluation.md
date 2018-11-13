@@ -18,6 +18,7 @@
 * [Building Analytics](./Use-Cases:-Evaluation#building_analytics)
 * [Finding your way](./Use-Cases:-Evaluation#finding_your_way)
 * [How are we doing?](./Use-Cases:-Evaluation#how_are_we_doing)
+* [I know what’s good for you](./Use-Cases:-Evaluation#I_know_whats_good_for_you)
 
 <a name="Ensuring_wellbeing"></a>
 ### Ensuring wellbeing
@@ -612,6 +613,33 @@ The core functionality is to obtain feedback on the IC itself, specifically:
 <ul><li>Unstructured feedback</li>
 <li>Structured feedback</li>
 <li>Sentiment/Emotion</li></ul>
+</td></tr>
+</table>
+
+<a name="I_know_whats_good_for_you"></a>
+### I know what’s good for you
+<table>
+<tr><td align="left">URL</td><td>https://intelligentcampus.jiscinvolve.org/wp/2017/05/16/i-know-whats-good-for-you/</td></tr>
+<tr><td align="left">Functionality</td><td>
+
+The use case explore how an intelligent campus could (with consent) support a learner’s health and wellbeing as a goal rather rather than simply increase efficiency.</td></tr>
+<tr><td align="left">Use Case Examples</td><td>
+
+**Wayfinding combined with exercise goals**: “Imagine the scenario where a learner has requested the university intelligent agent to help them be more healthy. The learner arrives on campus and asks Siri or their university intelligent agent where can I get on a computer, the university intelligent agent doesn’t send the learner to the closest free computer, but recommends the learner go to a computer lab on the other side of campus.”
+
+**Programmed break recommendations and targeted offers for healthy nudges**: After two hours the university intelligent agent then recommends the learner take a break and provides a voucher for a free or cut price healthy snack and drink in the coffee shop on the other side of campus.
+
+**Campus health analytics**: The university can use the resulting data (with consent) to analyse what interventions are successful and which ones aren’t.
+
+Overall the result will be learners who are healthier, potentially happier (wellbeing) and this could have an impact on the overall learning experience.
+</td></tr>
+<tr><td align="left">Measures and notes</td><td>
+
+Use **Unstructured Feedback** and **Structured Feedback** to determine whether the advice is working as intended, and assess the success of interventions.
+
+Use **Student Location** combined with **Student Preferences** to create tailored **Wayfinding Algorithm** results that meet health objectives.
+
+Use **Physical Wellbeing** sensors and **Student Preferences** to create **Targeted Offers**.
 </td></tr>
 </table>
 
