@@ -9,6 +9,7 @@
 * [Hey Siri, what do I need to learn?](./Use-Cases:-Evaluation#hey_siri_what_do_I_need_to_learn)
 * [Adapting to needs – intelligent accessibility](./Use-Cases:-Evaluation#adapting_to_needs_intelligent_accessibility)
 * [Do you need help?](./Use-Cases:-Evaluation#do_you_need_help)
+* [Going Mobile](./Use-Cases:-Evaluation#going_mobile)
 
 <a name="Ensuring_wellbeing"></a>
 ### Ensuring wellbeing
@@ -301,6 +302,42 @@ None
 <ul><li>Sentiment/Emotion</li></ul>
 </td></tr>
 </table>
+
+<a name="going_mobile"></a>
+### Going Mobile
+<table>
+<tr><td align="left">URL</td><td>https://intelligentcampus.jiscinvolve.org/wp/2017/06/20/going-mobile/</td></tr>
+<tr><td align="left">Functionality</td><td>
+Mobile apps integrated with the intelligent campus. I think the key with this use case is not just “having mobile apps”, but taking the data, analysing / processing, then doing something. So, many current apps are perhaps “smart” but not “intelligent”.
+
+The core current functionality is:
+
+* Managing library account, catalogues and e-publications
+* Viewing personalise timetables
+* University and campus news
+* Maps
+* Find PCs
+* Make payments
+</td></tr>
+<tr><td align="left">Use Case Examples</td><td>
+
+**Real World**
+
+**Augmented reality**: range of examples including: simulation environments in many disciplines
+Wearable devices: as new interfaces.
+
+**Potential**
+
+**Removable or wearable implants**: as new interfaces, particularly for recording everything the connected student sees, hears, learns.</td></tr>
+<tr><td align="left">Measures and notes</td><td>
+<ul><li>Student Location</li>
+<li>Structured feedback</li>
+<li>Physical Well Being</li>
+<li>Personal preferences</li></ul>
+</td></tr>
+</table>
+
+
 
 ## 2.0 Blank Template
 
