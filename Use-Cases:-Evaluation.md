@@ -5,7 +5,7 @@
 * [Nudge Me](./Use-Cases:-Evaluation#nudge_me)
 * [Intelligent Spaces for learning](./Use-Cases:-Evaluation#intelligent_spaces_for_learning)
 * [I think I know the way!](./Use-Cases:-Evaluation#I_think_I_know_the_way)
-* [I know how you’re feeling](./Use-Cases:-Evaluation#I_know_how_you’re_feeling)
+* [I know how youre feeling](./Use-Cases:-Evaluation#I_know_how_youre_feeling)
 
 <a name="Ensuring_wellbeing"></a>
 ### Ensuring wellbeing
@@ -184,7 +184,7 @@ Functionality could be split into three areas.
 </td></tr>
 </table>
 
-<a name="I_know_how_you’re_feeling"></a>
+<a name="I_know_how_youre_feeling"></a>
 ### I know how you’re feeling
 <table>
 <tr><td align="left">URL</td><td>https://intelligentcampus.jiscinvolve.org/wp/2017/06/19/i-know-how-youre-feeling/</td></tr>
