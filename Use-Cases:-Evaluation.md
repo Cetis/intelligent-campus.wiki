@@ -8,6 +8,7 @@
 * [I know how youre feeling](./Use-Cases:-Evaluation#I_know_how_youre_feeling)
 * [Hey Siri, what do I need to learn?](./Use-Cases:-Evaluation#hey_siri_what_do_I_need_to_learn)
 * [Adapting to needs – intelligent accessibility](./Use-Cases:-Evaluation#adapting_to_needs_intelligent_accessibility)
+* [Do you need help?](./Use-Cases:-Evaluation#do_you_need_help)
 
 <a name="Ensuring_wellbeing"></a>
 ### Ensuring wellbeing
