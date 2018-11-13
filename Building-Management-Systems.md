@@ -35,8 +35,77 @@ Many different systems in use; there is no single survey I could locate for iden
 However this is a mix of BIMS, BMS and FMS products. 
 
 # Standards
-BMS systems have been around in some form for a long time; there are numerous low-level standards for the communications architecture of a BMS, e.g. ISO 16484-5:2017 specifies the Building automation and control systems (BACS, usually abbreviated BACNet to distinguish it from the banking system) protocol used by many sensors and actuators linked to a BMS. However, BACNete is very low level.
+BMS systems have been around in some form for a long time; there are numerous low-level standards for the communications architecture of a BMS, e.g. ISO 16484-5:2017 specifies the Building automation and control systems (BACS, usually abbreviated BACNet to distinguish it from the banking system) protocol used by many sensors and actuators linked to a BMS. 
 
-Modbus RTU is another common standard; again this is very low-level.
+BACNet defines how controllers, sensors and management consoles exchange messages, and a set of common "objects":
+
+* Access Credential
+* Access Door
+* Access Point
+* Access Rights
+* Access User
+* Access Zone
+* Accumulator
+* Alert Enrollment
+* Analog Input
+* Analog Output
+* Analog Value
+* Averaging
+* Binary Input
+* Binary Lighting Output
+* Binary Output
+* Binary Value
+* BitString Value
+* Calendar
+* Channel
+* CharacterString Value
+* Command
+* Credential Data Input
+* Date Pattern Value
+* Date Value
+* DateTime Pattern Value
+* DateTime Value
+* Device
+* Elevator Group
+* Escalator
+* Event Enrollment
+* Event Log
+* File
+* Global Group
+* Group
+* Integer Value
+* Large Analog Value
+* Life Safety Point
+* Life Safety Zone
+* Lift
+* Lighting Output
+* Load Control
+* Loop
+* Multi-state Input
+* Multi-state Output
+* Multi-state Value
+* Network Port
+* Network Security
+* Notification Class
+* Notification Forwarder
+* Octetstring Value
+* Positive Integer Value
+* Program
+* Pulse Converter
+* Schedule
+* Structured View
+* Time Pattern Value
+* Time Value
+* Timer
+* Trend Log
+* Trend Log Multiple
+
+Each object can have various properties, and send and receive messages ("services" in BACNet terminology) to read and set those properties.
+
+An "Analog Input Object" is the BACNet object typically used for communication with sensors.
+
+More information here: http://www.bacnet.org/Bibliography/ES-7-96/ES-7-96.htm
+
+Modbus RTU is another common standard; but this is very low-level.
 
 Proprietary interfaces include Trend BEMS Protocol and LonWorks LON Protocol; many other manufacturers have their own proprietary interfaces.
