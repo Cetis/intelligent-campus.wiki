@@ -6,7 +6,7 @@
 * [Intelligent Spaces for learning](./Use-Cases:-Evaluation#intelligent_spaces_for_learning)
 * [I think I know the way!](./Use-Cases:-Evaluation#I_think_I_know_the_way)
 * [I know how youre feeling](./Use-Cases:-Evaluation#I_know_how_youre_feeling)
-* [Hey Siri, what do I need to learn?](./Use-Cases:-Evaluation#hey_siri_what_do_I_need_to_learn?)
+* [Hey Siri, what do I need to learn?](./Use-Cases:-Evaluation#hey_siri_what_do_I_need_to_learn)
 
 <a name="Ensuring_wellbeing"></a>
 ### Ensuring wellbeing
