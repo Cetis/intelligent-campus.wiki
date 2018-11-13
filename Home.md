@@ -10,7 +10,8 @@ The main output of our work is an [intelligent campus data specification](https:
 The wiki contains:
 
 - [Information model diagram](https://github.com/Cetis/intelligent-campus/wiki/Information-Model)
-- [Evaluation of the Jisc use cases](https://github.com/Cetis/intelligent-campus/wiki/Use-Cases)
+- [Evaluation of the Jisc use cases](https://github.com/Cetis/intelligent-campus/wiki/Use-Cases: Evaluation)
+- [Detailed narrative examples of use cases, showing relationship to the Information Model](https://github.com/Cetis/intelligent-campus/wiki/Use-Cases:-detailed-narrative-examples)
 - [Existing algorithms used to process relevant data](https://github.com/Cetis/intelligent-campus/wiki/Algorithms-Catalogue)
 - [External data standards and data sources used](https://github.com/Cetis/intelligent-campus/wiki/Data-Standards-and-Data-Sources)
 - [Catalogue of the types of measures or feedback used to quantify or describe situations relevant to intelligent campus data](https://github.com/Cetis/intelligent-campus/wiki/Measures-Catalogue)
