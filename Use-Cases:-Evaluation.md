@@ -189,5 +189,18 @@ Functionality could be split into three areas.
 <tr><td align="left">URL</td><td> </td></tr>
 <tr><td align="left">Functionality</td><td> </td></tr>
 <tr><td align="left">Use Case Examples</td><td> </td></tr>
-<tr><td align="left">Measures and notes</td><td> </td></tr>
+<tr><td align="left">Measures and notes</td><td>
+<ul><li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+</ul>
+
+</td></tr>
 </table>
