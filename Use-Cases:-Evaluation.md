@@ -13,6 +13,7 @@
 * [I didn’t know I needed to ask](./Use-Cases:-Evaluation#I_didnt_know_I_needed_to_ask)
 * [I recognise you…](./Use-Cases:-Evaluation#I_recognise_you)
 * [In the city there’s a thousand faces, all shining bright](./Use-Cases:-Evaluation#In_the_city_theres_a_thousand_faces_all_shining_bright)
+* [Location, Location, Education](./Use-Cases:-Evaluation#location_location_education)
 
 <a name="Ensuring_wellbeing"></a>
 ### Ensuring wellbeing
@@ -425,6 +426,57 @@ The core functionality is:
 </td></tr>
 </table>
 
+<a name="location_location_education"></a>
+### Location, Location, Education
+<table>
+<tr><td align="left">URL</td><td>https://intelligentcampus.jiscinvolve.org/wp/2017/11/16/location-location-education/</td></tr>
+<tr><td align="left">Functionality</td><td>
+Location aware learning:
+
+* learning opportunities that take advantage of student's current physical location by knowing where the student's device is (proxy for student’s location).
+
+* Exploration of learning resources and opportunities across campus… 
+* … and outside the campus
+
+Augmented reality:
+
+* mobile and wearable technologies
+ - Uses AR to gather and present location-based information
+
+* Simultaneous localization and mapping (SLAM)
+ - For example, Wikitude
+
+* Learning groups, based on location
+ - need IDs and locations of other learners
+</td></tr>
+<tr><td align="left">Use Case Examples</td><td>
+
+**Real World**
+
+**Appalachian State University**: use of QR codes to identify native plants
+
+**Australia Zoo App**: links location to mobile learning module
+
+**The University of Tampere in Finland**: indoor and outdoor location pinpointing
+
+**AR; Lookaround at International Institute of Information Technology, Bangalore**: provision of location based information on a mobile device using an AR interface
+
+**Wikitude** at Terracotta Warriors exhibition at the Franklin Institute
+
+**Potential**
+
+**Athabasca University**: investigating Mobile Virtual Campus, using mobile, AR and location-aware learning objects.
+</td></tr>
+<tr><td align="left">Measures and notes</td><td>
+<ul><li>Structured feedback</li>
+<li>Formal Assessments</li>
+<li>Student Location</li>
+<li>Assessment of students circumstances</li>
+<li>Environmental Access</li>
+<li>Environment Monitoring</li>
+<li>Personal preferences</li></ul>
+</td></tr>
+</table>
 
 ## 2.0 Blank Template
 
