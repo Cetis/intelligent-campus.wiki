@@ -278,20 +278,27 @@ Connecting accessibility apps with classroom facilities
 <a name="do_you_need_help"></a>
 ### Do you need help?
 <table>
-<tr><td align="left">URL</td><td> </td></tr>
-<tr><td align="left">Functionality</td><td> </td></tr>
-<tr><td align="left">Use Case Examples</td><td> </td></tr>
+<tr><td align="left">URL</td><td>https://intelligentcampus.jiscinvolve.org/wp/2017/07/17/do-you-need-help/</td></tr>
+<tr><td align="left">Functionality</td><td>
+The core functionality is the use of facial recognition software and emotional recognition software to discover when students are “troubled” and might need an appropriate intervention.
+
+* facial recognition software
+* emotional recognition software
+* intervention
+</td></tr>
+<tr><td align="left">Use Case Examples</td><td>
+
+**Real World**
+
+None
+
+**Potential**
+
+**Emotional Recognition in the Library**: Using facial and emotional recognition software to support identification of students needing help. Needs to know what a “troubled” expression is.
+
+**AI that predicts attitudes and actions based on facial expressions**: Currently used in advertising. Apple, Google and Facebook all pursuing this.</td></tr>
 <tr><td align="left">Measures and notes</td><td>
-<ul><li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li></ul>
+<ul><li>Sentiment/Emotion</li></ul>
 </td></tr>
 </table>
 
