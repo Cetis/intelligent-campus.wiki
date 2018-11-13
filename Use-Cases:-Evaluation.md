@@ -1,10 +1,7 @@
 ## Table of Contents
-[Breakdown of Use Cases](./Use-Cases:-Evaluation#list)
+
 * [Ensuring wellbeing](./Use-Cases:-Evaluation#Ensuring_wellbeing)
 
-
-<a name="list"></a>
-## Breakdown of Use Cases
 
 <a name="Ensuring_wellbeing"></a>
 ### Ensuring wellbeing
