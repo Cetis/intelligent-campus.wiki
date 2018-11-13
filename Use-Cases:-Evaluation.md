@@ -15,6 +15,7 @@
 * [In the city there’s a thousand faces, all shining bright](./Use-Cases:-Evaluation#In_the_city_theres_a_thousand_faces_all_shining_bright)
 * [Location, Location, Education](./Use-Cases:-Evaluation#location_location_education)
 * [There’s no room!](./Use-Cases:-Evaluation#theres_no_room)
+* [Building Analytics](./Use-Cases:-Evaluation#building_analytics)
 
 <a name="Ensuring_wellbeing"></a>
 ### Ensuring wellbeing
@@ -512,6 +513,39 @@ Unspecified
 </td></tr>
 </table>
 
+<a name="building_analytics"></a>
+### Building Analytics
+<table>
+<tr><td align="left">URL</td><td>https://intelligentcampus.jiscinvolve.org/wp/2017/10/11/building-analytics/</td></tr>
+<tr><td align="left">Functionality</td><td>
+
+Core functionality is using data about buildings to inform the management of the estate. These are broadly within the area of “smart building” technologies, but applied across a campus.
+
+_Universities have large numbers of buildings of varying ages and conditions, spread over a wide geographic area, sometimes multiple campuses. Managing energy, waste and resources efficiently is important for a number of reasons, including financial pressures, environmental principles and regulations, and improved working conditions for campus users._
+</td></tr>
+<tr><td align="left">Use Case Examples</td><td>
+
+**Adaptive facilities**: Using the occupancy of buildings and rooms to adjust heating, lighting, ventilation etc.
+
+**Predictive facilities**: Using the weather conditions and predicted **occupancy **of the room (e.g. by **traffic monitoring**); perhaps dynamic temperature that takes account of people coming in from the cold and then warming up as they adjust, or getting colder as they sit still. Predicting the conditions for the following day, setting heating and lighting accordingly ; informing room users of the conditions, or even what part of the room is warmer or colder.
+
+**Adaptive energy use**: Using the real time cost of **energy usage**, taking advantage of cheaper energy at different times
+
+**Feedback on facilities**: Use **structured or unstructured feedback** from people currently within the building, individually reporting their comfort level or reporting problems via mobile devices.
+
+**Adaptive waste collection**: Sensors reporting **waste **levels from bins to optimise collection.
+
+**Smart maintenance**: **Wear and usage** sensors predicting the need for preventative maintenance, reducing time and effort spent on building</td></tr>
+<tr><td align="left">Measures and notes</td><td>
+<ul><li>Traffic Monitoring</li>
+<li>Energy Use</li>
+<li>Occupancy</li>
+<li>Waste</li>
+<li>Wear and Usage</li>
+<li>Structured Feedback</li>
+<li>Unstructured Feedback</li></ul>
+</td></tr>
+</table>
 
 ## 2.0 Blank Template
 
