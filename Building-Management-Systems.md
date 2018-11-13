@@ -129,3 +129,9 @@ This abstracts over ModBus and BACNet devices with a REST API; this provides met
 # Analytics
 
 SkySpark is an example of building analytics that uses BACNet interfaces to gather data: https://skyfoundry.com/product
+
+Visual BACNet is another example: http://optigo.net/visual-bacnet
+
+# From BACNet to Activity Data
+
+For BMS sensors using BACNet to be used in intelligent campus, some bridging will be required. This can be facilitated down at the device level by using semantic tags in the BACNet devices themselves (see https://newdeal.blog/bacnet-a-foundation-for-building-analytics-16ee91d9aaa3), but at least some level of middleware will be needed to gather properties from devices, and convert those properties into sensor events. The WattSense "Box" looks like one potential solution for this; otherwise, events will need to be mediated by higher-level systems in the estates "stack" such as the BIMS or FMS.
