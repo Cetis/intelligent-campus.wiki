@@ -99,6 +99,7 @@
 <tr><td align="left">URL</td><td>https://intelligentcampus.jiscinvolve.org/wp/2017/11/15/intelligent-spaces-for-learning/</td></tr>
 <tr><td align="left">Functionality</td><td>The core functionality is the intelligent transformation of physical learning spaces. Using information regarding the space itself, activities that are taking place in it and the requirements of its users.
 Functionality could be split into three areas.
+
 **Structural functionality**: Does the structure of the room need to change? Walls, floors, ceilings.
 
 **Changes to equipment, classroom setup, functionality of room**: are there different equipment or classroom setups based on pedagogy needs.
