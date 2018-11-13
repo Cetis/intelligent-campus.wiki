@@ -12,6 +12,6 @@ The starting point for our work was Jisc's list of use cases, supplemented by in
 
 # The Cetis team
 
-Alan Paull (alan@cetis.org.uk)
-David Sherlock (david@cetis.org.uk)
-Scott Wilson (scott@cetis.org.uk
+- Alan Paull (alan@cetis.org.uk)
+- David Sherlock (david@cetis.org.uk)
+- Scott Wilson (scott@cetis.org.uk
