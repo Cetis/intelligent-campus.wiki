@@ -168,7 +168,19 @@ Functionality could be split into three areas.
 **Resource Usage**: Find routes to available resources such as a workstation or a seat in the library that is currently unoccupied
 
 **Two way communication**: Academic departments can be made aware of students on campus and their location.</td></tr>
-<tr><td align="left">Measures and notes</td><td> </td></tr>
+<tr><td align="left">Measures and notes</td><td>
+<ul><li>Formal Assessment</li>
+<li>Student Preferences</li>
+<li>Environmental accessibility of locations</li>
+<li>Assessment of needs of students with disabilities</li>
+<li>Environmental accessibility of locations</li>
+<li>Energy Use</li>
+<li>Environment Monitoring</li>
+<li>Student Location</li>
+<li>Occupancy</li>
+<li>Traffic Monitoring</li>
+</ul>
+</td></tr>
 </table>
 
 ## 2.0 Blank Template
