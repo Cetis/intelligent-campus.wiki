@@ -1,9 +1,12 @@
 ## Table of Contents
-*	1.0	[Breakdown of Use Cases](./Use-Cases#list)
+[Breakdown of Use Cases](./Use-Cases:-Evaluation#list)
+* [Ensuring wellbeing](./Use-Cases:-Evaluation#Ensuring_wellbeing)
 
 
 <a name="list"></a>
-## 1.0 Breakdown of Use Cases
+## Breakdown of Use Cases
+
+<a name="Ensuring_wellbeing"></a>
 ### Ensuring wellbeing
 <table>
 <tr><td align="left">URL</td><td>https://intelligentcampus.jiscinvolve.org/wp/2017/06/21/ensuring-wellbeing</td></tr>
@@ -32,6 +35,15 @@
 <li>Physical Well Being</li>
 <li>Sentiment/Emotion</li></ul>
 </td></tr>
+</table>
+
+### heading
+<table>
+<tr><td align="left"></td><td> </td></tr>
+<tr><td align="left">URL</td><td> </td></tr>
+<tr><td align="left">Functionality</td><td> </td></tr>
+<tr><td align="left">Use Case Examples</td><td> </td></tr>
+<tr><td align="left">Measures and notes</td><td> </td></tr>
 </table>
 
 ## 2.0 Blank Template
