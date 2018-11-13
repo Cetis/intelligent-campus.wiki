@@ -5,6 +5,7 @@
 * [Nudge Me](./Use-Cases:-Evaluation#nudge_me)
 * [Intelligent Spaces for learning](./Use-Cases:-Evaluation#intelligent_spaces_for_learning)
 * [I think I know the way!](./Use-Cases:-Evaluation#I_think_I_know_the_way)
+* [I know how you’re feeling](./Use-Cases:-Evaluation#I_know_how_you’re_feeling)
 
 <a name="Ensuring_wellbeing"></a>
 ### Ensuring wellbeing
@@ -183,7 +184,30 @@ Functionality could be split into three areas.
 </td></tr>
 </table>
 
+<a name="I_know_how_you’re_feeling"></a>
+### I know how you’re feeling
+<table>
+<tr><td align="left">URL</td><td>https://intelligentcampus.jiscinvolve.org/wp/2017/06/19/i-know-how-youre-feeling/</td></tr>
+<tr><td align="left">Functionality</td><td>The core functionality is the ability to monitor emotional strain, level of attention and engagement on staff and students through emotional recognition software that works in conjunction with CCTV or classroom cameras.</td></tr>
+<tr><td align="left">Use Case Examples</td><td>
+
+**Real World**
+
+**Attendance Monitoring**:Sichuan University China has previously used facial recognition for attendance and is now starting to use emotion recognition
+
+ESG business school is also planning on monitoring attendance levels via facial recognition but is also adding webcam analysis to online courses, to identify eye and facial movements.
+</td></tr>
+<tr><td align="left">Measures and notes</td><td>
+<ul><li>Formal Assessment</li>
+<li>Sentiment/Emotion</li>
+</ul>
+</td></tr>
+</table>
+
+
 ## 2.0 Blank Template
+
+<a name=""></a>
 ### heading
 <table>
 <tr><td align="left">URL</td><td> </td></tr>
