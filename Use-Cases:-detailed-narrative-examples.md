@@ -1,4 +1,4 @@
-## Narrative example in relation to environmental data
+## Using Environmental Data
 _(Words in italic parentheses relate to the [information model diagram](https://github.com/Cetis/intelligent-campus/wiki/Information-Model).)_
 
 Supports the Use Cases: _What do you mean all the rooms are booked?_, _Intelligent Spaces for learning_, _There’s no room!_, _Building Analytics_ and _If the walls could talk_.
