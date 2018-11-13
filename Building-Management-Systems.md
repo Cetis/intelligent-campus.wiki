@@ -1,3 +1,9 @@
+# Scope of the BMS
+
+BMS systems are generally designed in a reflexive manner; they take data from sensors and parameters, and process this in real time to set the behaviour of controllers. HVAC is probably the most well known type of BMS application, but there are also security and energy management BMS capabilities.
+
+A BMS does not generally have any built-in analytics capability as its focus is on managing the building in real-time; predictive action is usually controlled by parameters and timers, either fixed in the system when the building was constructed, or set from control panels by estates staff.
+
 # Use in HE
 Many different systems in use; there is no single survey I could locate for identifying BMS market share. The UCISA CIS survey does ask about Estates IT in general; for 2017 the results where:
 
