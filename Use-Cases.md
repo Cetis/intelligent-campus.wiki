@@ -23,7 +23,15 @@
 **IoS monitoring**: Internet of things enabled devices such as fridges could keep track of students available food and suggest healthy meals or healthier alternatives.
 
 **Integration of personal fitness tools**: With access to individuals fitness apps or wearable devices campus communities could create social opportunities or competitions based around aggregated student fitness data. Tracking information could include sleep patterns and heart rate data.</td></tr>
-<tr><th align="left">Measures and notes</th><td> </td></tr>
+<tr><th align="left">Measures and notes</th><td>
+<ul><li>Unstructured feedback</li>
+<li>Structured feedback</li>
+<li>Formal Assessments</li>
+<li>Student Location</li>
+<li>Assessment of students circumstances</li>
+<li>Physical Well Being</li>
+<li>Sentiment/Emotion</li></ul>
+</td></tr>
 </table>
 
 ## 2.0 Blank Template
