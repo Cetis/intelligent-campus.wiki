@@ -3,6 +3,7 @@
 * [Ensuring wellbeing](./Use-Cases:-Evaluation#Ensuring_wellbeing)
 * [What do you mean all the rooms are booked?](./Use-Cases:-Evaluation#What_do_you_mean_all_the_rooms_are_booked)
 * [Nudge Me](./Use-Cases:-Evaluation#nudge_me)
+* [Intelligent Spaces for learning](./Use-Cases:-Evaluation#intelligent_spaces_for_learning)
 
 <a name="Ensuring_wellbeing"></a>
 ### Ensuring wellbeing
@@ -89,6 +90,51 @@
 <li>Personal preferences</li>
 <li>Assessment of students circumstances</li>
 <li>Physical well being</li></ul>
+</td></tr>
+</table>
+
+<a name="intelligent_spaces_for_learning"></a>
+### Intelligent Spaces for learning
+<table>
+<tr><td align="left">URL</td><td>https://intelligentcampus.jiscinvolve.org/wp/2017/11/15/intelligent-spaces-for-learning/</td></tr>
+<tr><td align="left">Functionality</td><td>The core functionality is the intelligent transformation of physical learning spaces. Using information regarding the space itself, activities that are taking place in it and the requirements of its users.
+Functionality could be split into three areas.
+**Structural functionality**: Does the structure of the room need to change? Walls, floors, ceilings.
+
+**Changes to equipment, classroom setup, functionality of room**: are there different equipment or classroom setups based on pedagogy needs.
+
+- Infrastructure for visitors
+
+- Infrastructure for disabled students
+
+- Formal / Informal settings
+
+- Deploying Collaborative tools
+
+- Deploying personalised tools and preferences
+
+- Mobile seating and furniture
+
+**Changes to environment**: The space may respond to environmental changes such as lighting, humidity, heating, c02, microbial contaminants
+
+- Automated heated/windows/lighting
+</td></tr>
+<tr><td align="left">Use Case Examples</td><td>
+
+**Real World**
+
+**The Decision Theatre**: An intelligent space at Newcastle University uses interactive walls where users can share data from mobile devices.</td></tr>
+<tr><td align="left">Measures and notes</td><td>
+<ul><li>Formal Assessment</li>
+<li>Student Preferences</li>
+<li>Environmental accessibility of locations</li>
+<li>Assessment of needs of students with disabilities</li>
+<li>Environmental accessibility of locations</li>
+<li>Energy Use</li>
+<li>Environment Monitoring</li>
+<li>Student Location</li>
+<li>Occupancy</li>
+</ul>
 </td></tr>
 </table>
 
