@@ -10,6 +10,8 @@
 * [Adapting to needs – intelligent accessibility](./Use-Cases:-Evaluation#adapting_to_needs_intelligent_accessibility)
 * [Do you need help?](./Use-Cases:-Evaluation#do_you_need_help)
 * [Going Mobile](./Use-Cases:-Evaluation#going_mobile)
+* [I didn’t know I needed to ask](./Use-Cases:-Evaluation#I_didnt_know_I_needed_to_ask)
+
 
 <a name="Ensuring_wellbeing"></a>
 ### Ensuring wellbeing
@@ -337,7 +339,30 @@ Wearable devices: as new interfaces.
 </td></tr>
 </table>
 
+<a name="I_didnt_know_I_needed_to_ask"></a>
+### I didn’t know I needed to ask
+<table>
+<tr><td align="left">URL</td><td>https://intelligentcampus.jiscinvolve.org/wp/2017/05/12/i-didnt-know-i-needed-to-ask/</td></tr>
+<tr><td align="left">Functionality</td><td>
+The core functionality is:
 
+* Pushing notifications to learners based on where the learner is on campus, when the learner is on campus, and how far the learner is on their learning journey.
+</td></tr>
+<tr><td align="left">Use Case Examples</td><td>
+
+**Real World**
+
+**Pushing notifications to learners...**: learner location, date/time, learner journey from HEP systems (some of this is done via HEP mobile apps)
+
+**Potential**
+
+**More potential in this for the future**
+</td></tr>
+<tr><td align="left">Measures and notes</td><td>
+<ul><li>Formal Assessments</li>
+<li>Student Location</li></ul>
+</td></tr>
+</table>
 
 ## 2.0 Blank Template
 
