@@ -533,7 +533,7 @@ _Universities have large numbers of buildings of varying ages and conditions, sp
 
 **Feedback on facilities**: Use **structured or unstructured feedback** from people currently within the building, individually reporting their comfort level or reporting problems via mobile devices.
 
-**Adaptive waste collection**: Sensors reporting **waste **levels from bins to optimise collection.
+**Adaptive waste collection**: Sensors reporting **waste** levels from bins to optimise collection.
 
 **Smart maintenance**: **Wear and usage** sensors predicting the need for preventative maintenance, reducing time and effort spent on building</td></tr>
 <tr><td align="left">Measures and notes</td><td>
