@@ -6,6 +6,7 @@
 * [Intelligent Spaces for learning](./Use-Cases:-Evaluation#intelligent_spaces_for_learning)
 * [I think I know the way!](./Use-Cases:-Evaluation#I_think_I_know_the_way)
 * [I know how youre feeling](./Use-Cases:-Evaluation#I_know_how_youre_feeling)
+* [Hey Siri, what do I need to learn?](./Use-Cases:-Evaluation#hey_siri_what_do_I_need_to_learn?)
 
 <a name="Ensuring_wellbeing"></a>
 ### Ensuring wellbeing
@@ -204,6 +205,36 @@ ESG business school is also planning on monitoring attendance levels via facial 
 </td></tr>
 </table>
 
+<a name="hey_siri_what_do_I_need_to_learn"></a>
+### Hey Siri, what do I need to learn?
+<table>
+<tr><td align="left">URL</td><td>https://intelligentcampus.jiscinvolve.org/wp/2017/05/29/hey-siri-what-do-i-need-to-learn/</td></tr>
+<tr><td align="left">Functionality</td><td>
+The core functionality is to a provide natural language processing AI that allowings user to ask any type of question.
+
+* Give automatic references to material
+* Give instant facts about coursework
+* Provide accessibility options for students who have difficulty with reading or writing
+* Identification of material, for example identification of images or language of text
+
+</td></tr>
+<tr><td align="left">Use Case Examples</td><td>
+
+**Real World**
+
+**Operating systems**: Many operating systems have natural language processing AI. Apple’s Siri, Microsoft’s Cortana and Google’s Google Assistant
+
+**Potential**
+
+**Personalised field trips**: An AI assistant can give contextual information to a location that the student is in. Examples include history or architecture student being notified when tha AI assistant when walking past a building or historical site that relates to their course.
+</td></tr>
+<tr><td align="left">Measures and notes</td><td>
+<ul><li>Student Preferences</li>
+<li>Student Location</li>
+<li>Formal Assessments</li></ul>
+</td></tr>
+</table>
+
 
 ## 2.0 Blank Template
 
@@ -223,8 +254,6 @@ ESG business school is also planning on monitoring attendance levels via facial 
 <li></li>
 <li></li>
 <li></li>
-<li></li>
-</ul>
-
+<li></li></ul>
 </td></tr>
 </table>
