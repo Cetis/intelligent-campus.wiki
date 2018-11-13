@@ -125,3 +125,7 @@ Wattsense is an example of an API layer over the top of BMS controllers and sens
 https://api.wattsense.com/
 
 This abstracts over ModBus and BACNet devices with a REST API; this provides methods to get the properties of a sensor with a given ID for a specified time range. This makes it easier to build dashboards and applications that make use of BMS sensors and controllers.
+
+# Analytics
+
+SkySpark is an example of building analytics that uses BACNet interfaces to gather data: https://skyfoundry.com/product
