@@ -2,6 +2,7 @@
 
 * [Ensuring wellbeing](./Use-Cases:-Evaluation#Ensuring_wellbeing)
 * [What do you mean all the rooms are booked?](./Use-Cases:-Evaluation#What_do_you_mean_all_the_rooms_are_booked)
+* [Nudge Me](./Use-Cases:-Evaluation#nudge_me)
 
 <a name="Ensuring_wellbeing"></a>
 ### Ensuring wellbeing
@@ -65,10 +66,35 @@
 </td></tr>
 </table>
 
+<a name="nudge_me"></a>
+### Nudge Me
+<table>
+<tr><td align="left">URL</td><td>https://intelligentcampus.jiscinvolve.org/wp/2017/10/12/nudge-me/</td></tr>
+<tr><td align="left">Functionality</td><td>The core functionality is to gentle encourage (nudge) individuals or groups to encourage a particular behaviour.</td></tr>
+<tr><td align="left">Use Case Examples</td><td>
+
+**Real World**
+
+**‘non intelligent’ examples**: Encouraging behaviour with small interventions is common but not always classed as as nudging. For example there are current examples of putting bins in the convenient places with green painted footsteps leading to the bin, or putting healthy food at eye level or using smaller plates in the campus cafeteria
+**Piano stairs, enjoying a nudge**: There are many of examples of stairs next to escalators being refurbished to replicate piano keys visually and to play notes when stepped on. Resulting in more people using the stairs rather than the escalator.
+“Your about to get in trouble” Leicester College and Manchester College use text based nudging to improve student attendance and attainment at Leicester College and Manchester College.
+
+**Potential**
+
+**Healthy Eating**: Information on allergies combined with campus menus to prove health access or allergy appropriate options
+**Integration with existing trackers**: Internet of things devices sensor opportunities for people to be nudged across campus. These could be integrated with current wearable devices that track our behaviour to nudge us to behave slightly different, by changing patterns of behaviour to make us work a little bit harder. For example taking a route that is currently more difficult to travel through. Data from public transport could be integrated to make offer public transport routes instead of driving.
+**Nudges dependant on students situations**: Student data could be used to nudge students dependent on their situation. For example students that are indicated at risk through their financial data could be nudged towards special offers in stores or towards free forms of entertainment.</td></tr>
+<tr><td align="left">Measures and notes</td><td>
+<ul><li>Formal Assessment</li>
+<li>Personal preferences</li>
+<li>Assessment of students circumstances</li>
+<li>Physical well being</li></ul>
+</td></tr>
+</table>
+
 ## 2.0 Blank Template
 ### heading
 <table>
-<tr><td align="left"></td><td> </td></tr>
 <tr><td align="left">URL</td><td> </td></tr>
 <tr><td align="left">Functionality</td><td> </td></tr>
 <tr><td align="left">Use Case Examples</td><td> </td></tr>
