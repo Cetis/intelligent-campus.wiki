@@ -158,10 +158,15 @@ Functionality could be split into three areas.
 **Potential**
 
 **Real time congestion calculation**: Real time location of users gives congestion calculations for areas of the maps
+
 **Best routes**: Fasted calculated routes can take into account congestion data, as well as things such as weather, for example, suggesting a student can take the longer but more sheltered route during a rainy day
+
 **Useful signation**: Students or visitors are given additional signage to events or locations they may be interested in. Calendar of events can be integrated in to the maps so that events are signposted on the day that they take place.
+
 **Accessibility**: Additional routes to locations taking into account facilities such as wheelchair access based on user disability needs
+
 **Resource Usage**: Find routes to available resources such as a workstation or a seat in the library that is currently unoccupied
+
 **Two way communication**: Academic departments can be made aware of students on campus and their location.</td></tr>
 <tr><td align="left">Measures and notes</td><td> </td></tr>
 </table>
