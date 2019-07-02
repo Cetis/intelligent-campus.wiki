@@ -12,4 +12,57 @@ The institution develops a tool to show the utilisation and expected utilisation
 * Compare the times of room bookings with occupancy, both occupied/empty and approximations of student numbers (are there rooms that are over- or under-utilised?)
 * Spot whether cancelled lectures have led to others picking up the empty room (can we handle cancellations better?)
 
+### Data behind the dashboard
 
+Data to create the example of a dashboard above comes from several sources. The environmental data sent from sensors is defined by the measurement specification. For example occupancy might be reported like this:
+```
+"measurement_event": {
+    "context": {
+        "id": "kccBCAICAQYR/zMBF2QOEAABARoB1gCfAQAJCUQ2QjI3ODiP",
+        "location": {
+            "room_id": "AS34"
+        },
+        "timestamp": "2019-06-10T12:15Z"
+    },
+    "measurement": {
+        "id": 129,
+        "type": “occupied”,
+        "value": “false”
+    },
+    "sensor": {
+		"id": "15"
+	}
+    }
+```
+Rooms are identified and mapped via a BIM system and are mapped to identifiers in the timetabling system.
+The sensor in the example (cf. Lone Rooftop) only has "occupied = true/false"; in Lone Rooftop this would be “Isempty: true”. It would be possible to use more Lone Rooftop data to look at numbers, so that utilisation could be measured.
+
+An Intelligent Campus booking_event record might look like this (non-relevant data omitted):
+
+<table>
+<tr>
+  <td>BOOKING_EVENT__ID</td><td>NAME</td><td>ROOM_ID</td><td>MOD_INSTANCE_ID</td><td>START_TIME</td><td>END_TIME</td>
+</tr>
+<tr>
+  <td>1234</td><td>Lecture: Introduction to computing</td><td>AS34</td><td>mi_01</td><td>2019-04-02T10:00</td><td>2019-04-02T13:00</td>
+</tr>
+</table>
+
+On the UDD, the module instance data is in the module_instance record. This includes both MOD_INSTANCE_ID and MOD_PERIOD. The latter refers to data identifying the start and end date of Semester 1. In addition, the UDD’s EVENT entity has EVENT_ID that matches directly with BOOKING_EVENT_ID.
+
+In this case, several potential links between the data sets can be identified:
+- ROOM_ID is on the measurement_event, the Intelligent Campus booking_event and the UDD event.
+- Intelligent Campus booking has the BOOKING_EVENT_ID that matches with the UDD EVENT_ID.
+- MOD_INSTANCE_ID is on the Intelligent Campus booking_event and on the UDD module_instance. It would also be on any relevant xAPI activity statement too.
+- Intelligent Campus BOOKING_PERIOD should match to an entry (PERIOD_CODE or PERIOD_NAME?) in the UDD PERIOD table.
+- Using the UDD, we can see the number of students on the module and extrapolate those that *should* be at the lecture
+
+In theory then, a dashboard could show:
+* Module
+* Lectures on the module
+* Rooms where the lectures will be / are being / have been held
+* Dates, times and frequencies of the lectures
+* Number of students expected to attend and actual attendance via xAPI attendance data
+* Whether the lecture went ahead (from occupancy)
+* Any mismatch between the booked time period and actual occupancy. For illustration, this example shows that, although the room was booked from 10:00 till 13:00, it was empty at 12:15, suggesting that the room is underutilised.
+* With Lone Rooftop (or similar) utilisation figures, it might be possible to show that the numbers suggest that Room AS34 is too large or not large enough for this group.
