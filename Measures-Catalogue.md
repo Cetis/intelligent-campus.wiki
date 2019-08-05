@@ -51,7 +51,7 @@ Form-based capture requires explicit permission.<br/>
 Mic-based capture has serious privacy issues.<br/> 
 Passive social media harvesting has serious privacy issues.<br/>     
 </td></tr>
-<tr><th align="left">Activity Sources</th><td>
+<tr><th align="left">Activity sources</th><td>
 VLE<br/> 
 CRM<br/> 
 Kiosk software<br/> 
@@ -85,7 +85,7 @@ This measure lends itself to all standard forms of machine learning and analytic
 Form-based capture requires explicit permission. <br/>
 Possible issues if identity is passively captured rather than user-initiated <br/>
 </td></tr>
- <tr><th align="left">Activity Sources</th><td> 
+ <tr><th align="left">Activity sources</th><td> 
 HappyOrNot terminals: https://www.happy-or-not.com/en/ <br/>
 VLE<br/>
 CRM<br/>
@@ -130,7 +130,7 @@ Match of captured image in database of images. Link to attendance system.<br/>
 Potentially serious concerns if capture is not triggered by the subject but is collected passively and context is also collected and retained.<br/>
 Passive facial / emotional recognition has extreme privacy issues.
  </td></tr>
- <tr><th align="left">Activity Sources</th><td> 
+ <tr><th align="left">Activity sources</th><td> 
 VLE<br/>
 Email<br/>
 Kiosk software<br/>
@@ -158,7 +158,7 @@ Student on Module Instance (if student and module are both captured)<br/>
 </td> </tr>
 <tr><th align="left">Algorithms</th><td> </td></tr>
 <tr><th align="left">Privacy</th><td>Concerns regarding results and grades of student</td></tr>
- <tr><th align="left">Activity Sources</th><td>VLE
+ <tr><th align="left">Activity sources</th><td>VLE
 Timetabling system<br/>
 Student Record System<br/>
  
@@ -194,7 +194,7 @@ Network and wireless usage<br/>
 <tr><th align="left">Privacy</th><td>
 Data should be about environment regarding buildings and places and should not be related to an individual person.
  </td></tr>
- <tr><th align="left">Activity Sources</th><td> 
+ <tr><th align="left">Activity sources</th><td> 
 </td></tr>
 </table>
 
@@ -211,7 +211,7 @@ Integration: access to / from city data hub</td> </tr>
 <tr><th align="left">Privacy</th><td>Likely that anonymised data only is needed, so less privacy issue.
 “Issues of privacy and security will be of great concern to all of the stakeholders.”
  </td></tr>
- <tr><th align="left">Activity Sources</th><td> City data hub
+ <tr><th align="left">Activity sources</th><td> City data hub
 Other road traffic nodes in campus or outside campus<br/>
 Wifi nodes
 
@@ -225,7 +225,7 @@ Wifi nodes
 <tr><th align="left">Contexts</th><td>Disability policies. Individual needs assessments usually required. Increasing number of students with disabilities, and recognition of need to handle demand. Pressure on resources, so intelligent solutions seen as needed. Greater emphasis on equality of access.  </td> </tr>
 <tr><th align="left">Algorithms</th><td> </td></tr>
 <tr><th align="left">Privacy</th><td>Paramount. Some individuals do not want to participate. “Students need to be confident that their information is kept private and shared appropriately with service providers. For universities there may be challenges in deciding on priorities and technical implementation of a wide range of devices and adjustments.” </td></tr>
- <tr><th align="left">Activity Sources</th><td> HEP systems containing disability data. Student_course_membership. Main source would be university assessments of needs at induction. Depends on student co-operation. Likely to be qualitative, rather than quantitative. Use case is very general, but there are specific technologies in use already - for example, text-to-speech and speech-to-text. These suggest analysis of use of the systems over time, so as to prioritise the most important.
+ <tr><th align="left">Activity sources</th><td> HEP systems containing disability data. Student_course_membership. Main source would be university assessments of needs at induction. Depends on student co-operation. Likely to be qualitative, rather than quantitative. Use case is very general, but there are specific technologies in use already - for example, text-to-speech and speech-to-text. These suggest analysis of use of the systems over time, so as to prioritise the most important.
 </td></tr>
 </table>
 
@@ -243,7 +243,7 @@ Weighting
   </td> </tr>
 <tr><th align="left">Algorithms</th><td> </td></tr>
 <tr><th align="left">Privacy</th><td>Paramount. Some individuals do not want to participate. Contains data about the student outside the institution </td></tr>
- <tr><th align="left">Activity Sources</th><td>
+ <tr><th align="left">Activity sources</th><td>
 Personal banking applications<br/>
 Student records system<br/>
 Health apps and fitness trackers<br/>
@@ -264,7 +264,7 @@ Result<br/>
  </td> </tr>
 <tr><th align="left">Algorithms</th><td>Targeted Offers: use health combined with preferences and other data to create “healthy nudges” such as discount codes for healthy foods and drinks. </td></tr>
 <tr><th align="left">Privacy</th><td> </td></tr>
- <tr><th align="left">Activity Sources</th><td> 
+ <tr><th align="left">Activity sources</th><td> 
 </td></tr>
 </table>
 
@@ -283,7 +283,7 @@ Preferencing setting<br/>
   </td> </tr>
 <tr><th align="left">Algorithms</th><td> </td></tr>
 <tr><th align="left">Privacy</th><td>Privacy of the student is a concern. Data will contain information on the services the students use as well as the preferences themselves</td></tr>
- <tr><th align="left">Activity Sources</th><td> 
+ <tr><th align="left">Activity sources</th><td> 
 </td></tr>
 </table>
 
@@ -300,7 +300,7 @@ Primarily geared to student location at appropriate level of granularity.
 <tr><th align="left">Privacy</th><td>
 Paramount. Some individuals do not want to participate. “Students need to be confident that their information is kept private and shared appropriately with service providers. For universities there may be challenges in deciding on priorities and technical implementation of a wide range of devices and adjustments.”
 Environmental reaction for 1 individual may point up that individual’s disability. </td></tr>
- <tr><th align="left">Activity Sources</th><td> Sensors at locations. Students’ devices. With base-line and in real-time.
+ <tr><th align="left">Activity sources</th><td> Sensors at locations. Students’ devices. With base-line and in real-time.
 </td></tr>
 </table>
 
@@ -331,7 +331,7 @@ City (or other broader location context than campus / institution)<br/>
 Anonymisation <br/>
 How is location data to be used in relation to interventions or other actions?
 </td></tr>
- <tr><th align="left">Activity Sources</th><td> Mobile devices
+ <tr><th align="left">Activity sources</th><td> Mobile devices
 Wi-fi nodes and other campus infrastructure sensors<br/>
 Bluetooth nodes<br/>
 Traffic flow data<br/>
@@ -422,7 +422,7 @@ Place (if locations are mapped)<br/>
   </td> </tr>
 <tr><th align="left">Algorithms</th><td>Predicting time-to-full based on previous patterns to schedule preventative clean-up </td></tr>
 <tr><th align="left">Privacy</th><td>Cameras may unintentionally capture individuals, so footage should not be retained. </td></tr>
- <tr><th align="left">Activity Sources</th><td>Waste management systems such as Smartbin: https://www.smartbin.com/markets/level-sensor-general-waste-recyclables/
+ <tr><th align="left">Activity sources</th><td>Waste management systems such as Smartbin: https://www.smartbin.com/markets/level-sensor-general-waste-recyclables/
 </td></tr>
 </table>
  
@@ -442,7 +442,7 @@ Facility/Item<br/>
   </td> </tr>
 <tr><th align="left">Algorithms</th><td>Predictive preventative maintenance </td></tr>
 <tr><th align="left">Privacy</th><td>Data should only relate to the facility, not the user </td></tr>
- <tr><th align="left">Activity Sources</th><td>Estate management systems <br/>
+ <tr><th align="left">Activity sources</th><td>Estate management systems <br/>
 IT Service management systems
  
 </td></tr>
@@ -465,7 +465,7 @@ Predictive analytics for yield from on-campus solar and wind generators (connect
 </td></tr>
 <tr><th align="left">Privacy</th><td>
 Not applicable
- <tr><th align="left">Activity Sources</th><td>Estate management systems.</td></tr>
+ <tr><th align="left">Activity sources</th><td>Estate management systems.</td></tr>
 </table>
 
 
