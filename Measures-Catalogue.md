@@ -331,7 +331,7 @@ City (or other broader location context than campus / institution)<br/>
 Anonymisation <br/>
 How is location data to be used in relation to interventions or other actions?
 </td></tr>
- <tr><th align="left">Activity sources</th><td> Mobile devices
+ <tr><th align="left">Activity sources</th><td> Mobile devices <br/>
 Wi-fi nodes and other campus infrastructure sensors<br/>
 Bluetooth nodes<br/>
 Traffic flow data<br/>
