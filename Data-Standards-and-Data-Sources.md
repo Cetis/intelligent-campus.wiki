@@ -2,7 +2,7 @@
 
 In our Use Cases, "environmental sensor data" means data collected from sensors in rooms and buildings that relate to temperature, humidity, sound, light, carbon dioxide and similar characteristics. Occupancy may also be considered here, as it uses room-based sensors; however, the technologies for occupancy are very varied (motion capture, infra-red, CCTV, and so on), so may have to be pulled out and considered separately.
 
-In the future, there may be scope to adopt relevant parts of BIM Level 3, but this only exists at present as a concept, not a model.
+In the future, there may be scope to adopt relevant parts of [BIM Level 3](https://www.thenbs.com/knowledge/bim-levels-explained), but this only exists at present as a concept, not a model.
 
 Our present [Environmental Sensor Data model](https://github.com/Cetis/intelligent-campus/tree/master/sensors) describes a generic way to collect sensor data that can be linked, via [Intelligent Campus geographical data](https://github.com/Cetis/intelligent-campus/tree/master/udd), to timetabling and booking data. As the timetabling and booking data contains data about modules and courses, we can then link through to the full panoply of data in the Learning Data Hub.
 
