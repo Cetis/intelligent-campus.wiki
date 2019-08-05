@@ -43,7 +43,7 @@ There are many different systems in use; there is no single survey I could locat
 However this is a mix of BIMS, BMS and FMS products. 
 
 # Standards
-BMS systems have been around in some form for a long time. There are numerous low-level standards for the communications architecture of a BMS, e.g. ISO 16484-5:2017 specifies the Building automation and control systems (BACS, usually abbreviated BACNet to distinguish it from the banking system) protocol used by many sensors and actuators linked to a BMS. 
+BMS systems have been around in some form for a long time. There are numerous low-level standards for the communications architecture of a BMS, e.g. ISO 16484-5:2017 specifies the Building automation and control systems (BACS, usually abbreviated [BACNet](https://en.wikipedia.org/wiki/BACnet) to distinguish it from the banking system) protocol used by many sensors and actuators linked to a BMS. 
 
 BACNet defines how controllers, sensors and management consoles exchange messages, and a set of common "objects":
 
