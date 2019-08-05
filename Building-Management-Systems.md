@@ -114,7 +114,7 @@ An "Analog Input Object" is the BACNet object typically used for communication w
 
 More information here: http://www.bacnet.org/Bibliography/ES-7-96/ES-7-96.htm
 
-Currently the level of semantic information is very low, however there is an initiative to harmonise semantic tagging of BACNet "objects" with [Project Haystack](http://www.prweb.com/releases/2018/03/prweb15264563.htm). This would then make it easier to gather data from devices as you would be able to query them by type of sensor, for example.
+Currently the level of semantic information is very low. However, there is an initiative to harmonise semantic tagging of BACNet "objects" with [Project Haystack](http://www.prweb.com/releases/2018/03/prweb15264563.htm). This would then make it easier to gather data from devices as you would be able to query them by type of sensor, for example.
 
 [Modbus RTU](https://en.wikipedia.org/wiki/Modbus) is another common standard; but this is very low-level.
 
