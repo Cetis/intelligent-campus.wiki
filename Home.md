@@ -17,7 +17,7 @@ The wiki contains:
 - [Catalogue of the types of measures or feedback used to quantify or describe situations relevant to intelligent campus data](https://github.com/Cetis/intelligent-campus/wiki/Measures-Catalogue)
 - [Capability model allowing a quick assessment of the maturity of a provider's campus location data](https://github.com/Cetis/intelligent-campus/wiki/Campus-location-data-capability)
 
-## Outline of work
+## Outline of Cetis' investigation of data and information requirements
 
 The starting point for our work was Jisc's list of use cases, supplemented by interviews with interested staff in universities and at vendors of HE systems software. We examined each use case in order to gain a deeper understanding of ‘the intelligent campus’ concept and to identify and list data requirements. We developed a process to analyse the use cases formally. This involved creating for each use case a description of its core functionality, brief descriptions of examples from the use case, and specific measures suggested or used in the examples. This analysis is available in the [Evaluation of the Jisc use cases](https://github.com/Cetis/intelligent-campus/wiki/Use-Cases:-Evaluation) section of the wiki.
 
