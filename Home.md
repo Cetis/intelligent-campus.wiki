@@ -19,10 +19,19 @@ The wiki contains:
 
 # Outline of work
 
-The starting point for our work was Jisc's list of use cases, supplemented by interviews with interested staff in universities. We examined each use case to identify and list data requirements. We then prioritised these requirements and are building up a view of the level of detail needed, in order to focus on the most important requirements at the start, while not precluding anything during an initial period of experimentation. We are mapping the data requirements to existing data in the Learning Data Hub to enable links between the two types of data.
+The starting point for our work was Jisc's list of use cases, supplemented by interviews with interested staff in universities and at vendors of HE systems software. We examined each use case in order to gain a deeper understanding of ‘the intelligent campus’ concept and to identify and list data requirements. We developed a process to analyse the use cases formally. This involved creating for each use case a description of its core functionality, brief descriptions of examples from the use case, and specific measures suggested or used in the examples. This analysis is available in the [Evaluation of the Jisc use cases](https://github.com/Cetis/intelligent-campus/wiki/Use-Cases:-Evaluation) section of the wiki.
+
+To help to structure and understand the data and information requirements derived from the use cases, we developed an information model with a [diagram](https://github.com/Cetis/intelligent-campus/wiki/Information-Model) to support it. This model linked elements in the vendor landscape (services and products) with Jisc analytics products built on the Learning Analytics infrastructure, with use cases and case studies, and with the technical specification products, including Methods, Measures and their Context.
+
+Elements of the data requirements information include a comprehensive List of Measures encountered in the examination of use cases, which we brought together in a [Measures Catalogue](https://github.com/Cetis/intelligent-campus/wiki/Measures-Catalogue). These range from ‘Unstructured Feedback’ to ‘Environment Monitoring’ to ‘Location’ to ‘Energy Use’. In accord with our information model, we analysed each measure for the methods used to obtain the data, the contexts in which measurement was carried out, the basis of any algorithms used, privacy implications and sources. This information provides the list of data requirements. During this work, we referred to a variety of existing data standards and data sources listed [here](https://github.com/Cetis/intelligent-campus/wiki/Data-Standards-and-Data-Sources).
+
+We then prioritised these requirements, in order to focus on those that were most advanced in activity within the HE sector, evidenced by our interviews with staff, supplemented by our own and Jisc’s knowledge, and likely to be the most immediately tractable in terms of data acquisition. Looking at practical data collection issues at the start helped us to keep our feet on the ground in respect of implementation issues. The areas we agreed to focus on were environmental sensing and wayfinding, typified by the following use cases (links are to our evaluations, which also contain a link to the use cases): [Building analytics](https://github.com/Cetis/intelligent-campus/wiki/Use-Cases:-Evaluation#building_analytics), [Intelligent spaces for learning](https://github.com/Cetis/intelligent-campus/wiki/Use-Cases:-Evaluation#intelligent_spaces_for_learning), [Finding your way](https://github.com/Cetis/intelligent-campus/wiki/Use-Cases:-Evaluation#finding_your_way) and [I think I know the way](https://github.com/Cetis/intelligent-campus/wiki/Use-Cases:-Evaluation#I_think_I_know_the_way).
+
+We are mapping the data requirements to existing data in the Learning Data Hub to enable links between the two types of data.
 
 # The Cetis team
 
 - Alan Paull (alan@cetis.org.uk)
 - David Sherlock (david@cetis.org.uk)
-- Scott Wilson (scott@cetis.org.uk
+- Li Yuan (li@cetis.org.uk)
+- Scott Wilson (scott@cetis.org.uk)
