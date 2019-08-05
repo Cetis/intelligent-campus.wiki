@@ -360,7 +360,7 @@ Student on module instance<br/>
 Student on course instance<br/>
 Institution / inst_tier: campus-based location data<br/>
 City (or other broader location context than campus / institution) <br/> </td> </tr>
-<tr> <th align="left">Algorithms</th><td>Way-finding
+<tr> <th align="left">Algorithms</th><td>Way-finding <br/>
 Integration with maps<br/>
 Integration with timetables<br/>
  </td></tr>
