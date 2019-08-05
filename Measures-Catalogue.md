@@ -1,38 +1,29 @@
 ## Table of Contents
-*	1.0	[Measures Matrix](./Measures-Catalogue#matrix)
-*	2.0	[List of Measures](./Measures-Catalogue#list)
-	*	 2.1 [Unstructured Feedback](./Measures-Catalogue#unstructuredfeedback)
-	*	 2.2 [Structured Feedback](./Measures-Catalogue#structuredfeedback)
-	*	 2.3 [Sentiment/Emotion and facial recognition](./Measures-Catalogue#sentimentemotion)
-	*	 2.4 [Formal Assessments](./Measures-Catalogue#formalassessments)
-	*	 2.5 [Environment Monitoring](./Measures-Catalogue#environment)
-	*	 2.6 [Traffic Monitoring](./Measures-Catalogue#trafficmonitoring)
-	*	 2.7 [Assessment of needs of students with disabilities](./Measures-Catalogue#disabilities)
-	*	 2.8 [Assessment of students circumstances](./Measures-Catalogue#assessmentofcircumstancess)
-	*	 2.9 [Physical Well Being](./Measures-Catalogue#physical)
-	*	 2.10 [Student Preferences](./Measures-Catalogue#studentpreferences)
-	*	 2.11 [Environmental Accessibility](./Measures-Catalogue#environmentalaccessibility)
-	*	 2.12 [Student Location](./Measures-Catalogue#studentlocation)
-	*	 2.13 [Location](./Measures-Catalogue#location)
-	*	 2.14 [Occupancy](./Measures-Catalogue#Occupancy)
-	*	 2.15 [Waste](./Measures-Catalogue#waste)
-	*	 2.16 [Wear and usage](./Measures-Catalogue#Wearandusage)
-	*	 2.17 [Energy Use](./Measures-Catalogue#energyuse)
-	*	 2.18 [Utilisation](./Measures-Catalogue#utilisation)
-
-
-
-
-
-<a name="matrix"></a>
-## 1.0 Matrix of Measures and Usecases
-
+*	[List of Measures](./Measures-Catalogue#list)
+	*	 1 [Unstructured Feedback](./Measures-Catalogue#unstructuredfeedback)
+	*	 2 [Structured Feedback](./Measures-Catalogue#structuredfeedback)
+	*	 3 [Sentiment/Emotion and facial recognition](./Measures-Catalogue#sentimentemotion)
+	*	 4 [Formal Assessments](./Measures-Catalogue#formalassessments)
+	*	 5 [Environment Monitoring](./Measures-Catalogue#environment)
+	*	 6 [Traffic Monitoring](./Measures-Catalogue#trafficmonitoring)
+	*	 7 [Assessment of needs of students with disabilities](./Measures-Catalogue#disabilities)
+	*	 8 [Assessment of students circumstances](./Measures-Catalogue#assessmentofcircumstancess)
+	*	 9 [Physical Well Being](./Measures-Catalogue#physical)
+	*	 10 [Student Preferences](./Measures-Catalogue#studentpreferences)
+	*	 11 [Environmental Accessibility](./Measures-Catalogue#environmentalaccessibility)
+	*	 12 [Student Location](./Measures-Catalogue#studentlocation)
+	*	 13 [Location](./Measures-Catalogue#location)
+	*	 14 [Occupancy](./Measures-Catalogue#Occupancy)
+	*	 15 [Waste](./Measures-Catalogue#waste)
+	*	 16 [Wear and usage](./Measures-Catalogue#Wearandusage)
+	*	 17 [Energy Use](./Measures-Catalogue#energyuse)
+	*	 18 [Utilisation](./Measures-Catalogue#utilisation)
 
 <a name="list"></a>
-## 2.0 List of Measures
+## List of Measures
 
 <a name="unstructuredfeedback"></a>
-## 2.1 Unstructured Feedback
+## 1 Unstructured Feedback
 Unstructured text (or speech-to-text) captured from a range of methods.
 
 <table>
@@ -70,7 +61,7 @@ Social media sites<br/>
 </table>
 
 <a name="structuredfeedback"></a>
-## 2.2 structured Feedback
+## 2 Structured Feedback
 
 This can be either a simple “happiness rating”, or a rating in response to a specific contextual prompt, e.g. “How safe does it feel on campus?”, “How are the lunch queues today?”
 <table>
@@ -106,7 +97,7 @@ Notes: Physical button feedback devices are typically anonymous and placed in ge
 
 
 <a name="sentimentemotion"></a>
-## 2.3 Sentiment/Emotion and facial recognition
+## 3 Sentiment/Emotion and facial recognition
 Passive capture of emotion or sentiment. Can be derived from a range of modalities - textual, auditory, and visual. 
 <table>
 <tr><th align="left">Methods</th><td>
@@ -149,7 +140,7 @@ Social media sites<br/>
 </table>
 
 <a name="formalassessments"></a>
-## 2.4 Formal assessments
+## 4 Formal assessments
 Grades and results that have been given or award from an institution. Not limited to results from the current institution. May also include timetable information.
 <table>
 <tr><th align="left">Methods</th><td>
@@ -175,7 +166,7 @@ Student Record System<br/>
 </table>
 
 <a name="environment"></a>
-## 2.5 Environment Monitoring
+## 5 Environment Monitoring
 Environment monitoring collects data about the environment on campus.
 <table>
 <tr><th align="left">Methods</th><td>
@@ -208,7 +199,7 @@ Data should be about environment regarding buildings and places and should not b
 </table>
 
 <a name="trafficmonitoring"></a>
-## 2.6 Traffic Monitoring
+## 6 Traffic Monitoring
 <table>
 <tr><th align="left">Methods</th><td> >Unspecified in the Use Case, presumably traffic data collection via wifi and traffic monitoring, coupled with analysis of flows over time. Wifi “presence” data.
 Road traffic via cameras (video monitoring and analysis)
@@ -228,7 +219,7 @@ Wifi nodes
 </table>
 
 <a name="disabilities"></a>
-## 2.7 Assessment of needs of students with disabilities
+## 7 Assessment of needs of students with disabilities
 <table>
 <tr><th align="left">Methods</th><td>Personal assessment and categorisation. Suggests an ontology of “disabilities” - academic work already done on this, particularly in relation to elearning. Linked to relevant ontology of learning styles that may be specific to disabilities, for example text-to-speech technologies. </td>   </tr>
 <tr><th align="left">Contexts</th><td>Disability policies. Individual needs assessments usually required. Increasing number of students with disabilities, and recognition of need to handle demand. Pressure on resources, so intelligent solutions seen as needed. Greater emphasis on equality of access.  </td> </tr>
@@ -239,7 +230,7 @@ Wifi nodes
 </table>
 
 <a name="assessmentofcircumstances"></a>
-## 2.8 Assessment of students circumstances
+## 8 Assessment of students' circumstances
 
 Personal assessment and categorisation of social and personal circumstances
 
@@ -261,7 +252,7 @@ Health apps and fitness trackers<br/>
 </table>
 
 <a name="physical"></a>
-## 2.9 Physical Well Being
+## 9 Physical Well-Being
 <table>
 <tr><th align="left">Methods</th><td>Health apps<br/>
 Fitness trackers<br/>
@@ -279,7 +270,7 @@ Result<br/>
 
 
 <a name="studentpreferences"></a>
-## 2.10 Student Preferences
+## 10 Student Preferences
 
 <table>
 <tr><th align="left">Methods</th><td>Online form on kiosk <br/>
@@ -298,7 +289,7 @@ Preferencing Setting<br/>
 
 
 <a name="environmentalaccessibility"></a>
-## 2.11 Environmental accessibility of locations
+## 11 Environmental accessibility of locations
 
  <table>
 <tr><th align="left">Methods</th><td>Heat and light sensors with automatic adjustment triggered by automatically sensed student need based on individual. Visual and audio signal reactions relating to position (for example, at lifts). </td>   </tr>
@@ -317,7 +308,7 @@ Environmental reaction for 1 individual may point up that individual’s disabil
 
 
 <a name="studentlocation"></a>
-## 2.12 Student location
+## 12 Student location
 
  <table>
 <tr><th align="left">Methods</th><td>built-in mobile device functions<br/>
@@ -353,7 +344,7 @@ More devices, including wearable devices and implants. These are likely to be si
 
 
 <a name="Location"></a>
-## 2.13 Location
+## 13 Location
 
  <table>
 <tr><th align="left">Methods</th><td>QR codes (perhaps usage records location of student as the measure)?<br/>
@@ -388,7 +379,7 @@ More devices, including wearable devices and implants. These are likely to be si
 </table>
 
 <a name="occupancy"></a>
-## 2.14 Occupancy
+## 14 Occupancy
 Using a range of methods, measure the level of occupancy of a space - this could be a room, but also a thoroughfare. This can be used for a range of purposes - for example locating less busy spaces for wayfinding, as well as adapting the heating and lighting based on the current occupancy levels.
 
 
@@ -418,7 +409,7 @@ Predictive occupancy levels for timetabling and room booking or for environmenta
 
 
 <a name="waste"></a>
-## 2.15 Waste
+## 15 Waste
 Measure the volume, weight and/or composition of waste to help manage collection and disposal.
 
  <table>
@@ -438,7 +429,7 @@ Place (if locations are mapped)<br/>
 </table>
  
 <a name="Wearandusage"></a>
-## 2.16 Wear and Usage
+## 16 Wear and Usage
 Measure the level of wear and/or usage of a facility to schedule preventive maintenance.
 
 <table>
@@ -464,7 +455,7 @@ Many complex facilities already have built-in systems for this, such as vending 
 
 
 <a name="energyuse"></a>
-## 2.17 Energy Use
+## 17 Energy Use
 Using Smart Metering or similar, provide a measure of energy usage.
 
 <table>
@@ -483,7 +474,7 @@ Not applicable
 
 
 <a name="utilisation"></a>
-## 2.18 Utilisation
+## 18 Utilisation
 The level of utilisation of a bookable or shared resource, such as parking, or PCs. This could be at a granular level (e.g., which PCs have been booked), aggregate level (e.g. % of parking spaces occupied), or on a waiting time basis (e.g. how long until a pod will become free).
 
 <table>
@@ -507,7 +498,7 @@ Estate management<br/>
 </td></tr>
 </table>
 
-## 3.0 Blank Template
+## 2.0 Blank Template
 
 <table>
 <tr><th align="left">Methods</th><td> </td>   </tr>
