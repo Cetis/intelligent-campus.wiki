@@ -211,7 +211,7 @@ Integration: access to / from city data hub</td> </tr>
 <tr><th align="left">Privacy</th><td>Likely that anonymised data only is needed, so less privacy issue.
 “Issues of privacy and security will be of great concern to all of the stakeholders.”
  </td></tr>
- <tr><th align="left">Activity sources</th><td> City data hub
+ <tr><th align="left">Activity sources</th><td> City data hub <br/>
 Other road traffic nodes in campus or outside campus<br/>
 Wifi nodes
 
