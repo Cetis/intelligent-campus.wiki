@@ -1,4 +1,4 @@
-# List of Algorithms
+# Algorithms Catalogue
 
 ## 1 Wayfinding
 
