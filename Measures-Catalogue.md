@@ -353,7 +353,7 @@ Mobile and wearable technologies<br/>
 Simultaneous localization and mapping (SLAM)<br/>
  </td>   </tr>
 <tr><th align="left">Contexts</th><td>Location: geo-location broadly<br/>
-Place (within a geo-location): Accuracy of pin-pointing > depends on technology used; integration with maps (if any) 
+Place (within a geo-location): Accuracy of pin-pointing > depends on technology used; integration with maps (if any) <br/>
 Module or Course: Learning opportunity (module), or ad hoc learning - informal learning link (not sure how this context could be captured)?<br/>
 Student<br/>
 Student on module instance<br/>
@@ -364,10 +364,10 @@ City (or other broader location context than campus / institution) <br/> </td> <
 Integration with maps<br/>
 Integration with timetables<br/>
  </td></tr>
-<tr><th align="left">Privacy</th><td>Data capture for explicit tracking of individuals
+<tr><th align="left">Privacy</th><td>Data capture for explicit tracking of individuals <br/>
 Anonymisation <br/>
 How is location data to be used in relation to interventions or other actions? </td></tr>
- <tr><th align="left">Activity sources</th><td> Mobile devices
+ <tr><th align="left">Activity sources</th><td> Mobile devices <br/>
 Wi-fi nodes and other campus infrastructure sensors<br/>
 Bluetooth nodes<br/>
 Traffic flow data<br/>
