@@ -1,6 +1,6 @@
 # Jisc Intelligent Campus: Investigation of data and information requirements
 
-This wiki describes the work that Cetis is carrying out to support [Jisc's Intelligent Campus R&D project](https://www.jisc.ac.uk/rd/projects/intelligent-campus), researching the use of data to inform future campus developments.
+This wiki describes the work that Cetis carried out up to the end of July 2019 to support [Jisc's Intelligent Campus R&D project](https://www.jisc.ac.uk/rd/projects/intelligent-campus), researching the use of data to inform future campus developments.
 
 Our investigations are based on a range of [intelligent campus use cases](https://intelligentcampus.jiscinvolve.org/wp/use-cases/) developed by Jisc. An important context of the project is that requirements are based on Jisc's successful [Learning Analytics Service](https://www.jisc.ac.uk/learning-analytics), including its exising repository of student data, the [Learning Data Hub](https://docs.analytics.alpha.jisc.ac.uk/docs/learning-data-hub/Home).
 
