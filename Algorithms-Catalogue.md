@@ -1,19 +1,8 @@
-## Table of Contents
-*	1.0	[Algorithm Matrix](./Measures-Catalogue#matrix)
-*	2.0	[List of Algorithms ](./Measures-Catalogue#list)
+# List of Algorithms
 
+## 1 Wayfinding
 
-
-<a name="matrix"></a>
-## 1.0 Matrix of Measures and Usecases
-
-
-<a name="list"></a>
-## 2.0 List of Algorithms
-
-## 2.1 Wayfinding
-
-## 2.1.1 A*
+### 1.1 A*
 <table>
 <tr><th align="left">Algorithm</th><td>A*</td></tr>
 <tr><th align="left">Description</th><td>The most common algorithm for quickly finding one of the best routes from a source to a destination</td></tr>
@@ -22,7 +11,7 @@
 <tr><th align="left">Examples</th><td></tr>            
 </table>
 
-## 2.1.2 BFS
+### 1.2 BFS
 <table>
 <tr><th align="left">Algorithm</th><td>BFS - Breadth First Search</td></tr>
 <tr><th align="left">Description</th><td>A common algorithm for quickly finding a route from a source to a destination. BFS is fast and always returns the path with the smallest number of steps, but is primarily useful for unweighted graphs.</td></tr>
@@ -31,7 +20,7 @@
 <tr><th align="left">Examples</th><td></td></tr>
 </table>
 
-## 2.1.3 Dijkstra's algorithm
+### 1.3 Dijkstra's algorithm
 
 <table>
 <tr><th align="left">Algorithm</th><td>Dijkstra's algorithm </td></tr>
@@ -41,7 +30,7 @@
 <tr><th align="left">Examples</th><td>  </td></tr>  
 </table>
 
-## 2.1.4 ACO
+### 1.4 ACO
 
 <table>
 <tr><th align="left">Algorithm</th><td> </td></tr>
@@ -50,7 +39,7 @@
 <tr><th align="left">Examples</th><td>  </td></tr>  
 </table>
 
-## 2.1.5 A* with Knowledge Levels
+### 1.5 A* with Knowledge Levels
 
 Combines a heuristic pathfinding algorithm such as A* with multiple levels of knowledge within the representation. For example, first running A* to find the shortest route between buildings, then again to find the shortest route within the target building.
  
