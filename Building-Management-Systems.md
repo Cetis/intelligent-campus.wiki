@@ -1,13 +1,13 @@
 # Scope of the BMS
 
-BMS systems are generally designed in a reflexive manner; they take data from sensors and parameters, and process this in real time to set the behaviour of controllers. HVAC is probably the most well known type of BMS application, but there are also security and energy management BMS capabilities.
+BMS systems are generally designed in a reflexive manner; they take data from sensors and parameters, and process this in real time to set the behaviour of controllers. Heating, Ventilation and Air Conditioning (HVAC) is probably the most well known type of BMS application, but there are also security and energy management BMS capabilities.
 
-A BMS does not generally have any built-in analytics capability as its focus is on managing the building in real-time; predictive action is usually controlled by parameters and timers, either fixed in the system when the building was constructed, or set from control panels by estates staff. A BMS is often an embedded system of dedicated controllers rather than software-defined.
+A BMS does not generally have any built-in analytics capability, as its focus is on managing the building in real-time; predictive action is usually controlled by parameters and timers, either fixed in the system when the building was constructed, or set from control panels by estates staff. A BMS is often an embedded system of dedicated controllers rather than software-defined.
 
 BMS's are often part of a stack of estates systems, including Building Information Management Systems (BIMS) and Facilities Management Systems (FMS).
 
 # Use in HE
-Many different systems in use; there is no single survey I could locate for identifying BMS market share. The UCISA CIS survey does ask about Estates IT in general; for 2017 the results where:
+There are many different systems in use; there is no single survey I could locate for identifying BMS market share. The UCISA CIS survey does ask about Estates IT in general; for 2017 the results where:
 
 1. Planon	32
 1. Archibus	13
@@ -43,7 +43,7 @@ Many different systems in use; there is no single survey I could locate for iden
 However this is a mix of BIMS, BMS and FMS products. 
 
 # Standards
-BMS systems have been around in some form for a long time; there are numerous low-level standards for the communications architecture of a BMS, e.g. ISO 16484-5:2017 specifies the Building automation and control systems (BACS, usually abbreviated BACNet to distinguish it from the banking system) protocol used by many sensors and actuators linked to a BMS. 
+BMS systems have been around in some form for a long time. There are numerous low-level standards for the communications architecture of a BMS, e.g. ISO 16484-5:2017 specifies the Building automation and control systems (BACS, usually abbreviated BACNet to distinguish it from the banking system) protocol used by many sensors and actuators linked to a BMS. 
 
 BACNet defines how controllers, sensors and management consoles exchange messages, and a set of common "objects":
 
@@ -114,28 +114,26 @@ An "Analog Input Object" is the BACNet object typically used for communication w
 
 More information here: http://www.bacnet.org/Bibliography/ES-7-96/ES-7-96.htm
 
-Currently the level of semantic information is very low, however there is an initiative to harmonise semantic tagging of BACNet "objects" with Project Haystack (http://www.prweb.com/releases/2018/03/prweb15264563.htm). This would then make it easier to gather data from devices as you would be able to query them by type of sensor, for example.
+Currently the level of semantic information is very low, however there is an initiative to harmonise semantic tagging of BACNet "objects" with [Project Haystack](http://www.prweb.com/releases/2018/03/prweb15264563.htm). This would then make it easier to gather data from devices as you would be able to query them by type of sensor, for example.
 
-Modbus RTU is another common standard; but this is very low-level.
+[Modbus RTU](https://en.wikipedia.org/wiki/Modbus) is another common standard; but this is very low-level.
 
 Proprietary interfaces include Trend BEMS Protocol and LonWorks LON Protocol; many other manufacturers have their own proprietary interfaces.
 
 # APIs
 
-Wattsense is an example of an API layer over the top of BMS controllers and sensors:
+[Wattsense](https://wattsense.com/) is an example of an API layer over the top of BMS controllers and sensors:
 
 https://api.wattsense.com/
 
-This abstracts over ModBus and BACNet devices with a REST API; this provides methods to get the properties of a sensor with a given ID for a specified time range. This makes it easier to build dashboards and applications that make use of BMS sensors and controllers.
+This abstracts over ModBus and BACNet devices with a REST API. It provides methods to get the properties of a sensor with a given ID for a specified time range. This makes it easier to build dashboards and applications that make use of BMS sensors and controllers.
 
 # Analytics
 
-SkySpark is an example of building analytics that uses BACNet interfaces to gather data: https://skyfoundry.com/product
-
-Visual BACNet is another example: http://optigo.net/visual-bacnet
+[SkySpark](https://skyfoundry.com/product) is an example of building analytics that uses BACNet interfaces to gather data. [Visual BACNet](http://optigo.net/visual-bacnet) is another example.
 
 # From BACNet to Activity Data
 
-For BMS sensors using BACNet to be used in intelligent campus, some bridging will be required. This can be facilitated down at the device level by using semantic tags in the BACNet devices themselves (see https://newdeal.blog/bacnet-a-foundation-for-building-analytics-16ee91d9aaa3), but at least some level of middleware will be needed to gather properties from devices, and convert those properties into IC sensor measurement events. 
+For BMS sensors using BACNet for the intelligent campus, some bridging will be required. This can be facilitated down at the device level by using semantic tags in the BACNet devices themselves (see https://newdeal.blog/bacnet-a-foundation-for-building-analytics-16ee91d9aaa3), but at least some level of middleware will be needed to gather properties from devices and convert those properties into intelligent campus sensor measurement events. 
 
-The WattSense "Box" looks like one potential solution for this; also Project Haystack (https://project-haystack.org/) looks like an interesting open-source approach; otherwise, events will need to be mediated by higher-level systems in the estates "stack" such as the BIMS or FMS.
+The WattSense "Box" looks like one potential solution for this. Also, [Project Haystack](https://project-haystack.org/) looks like an interesting open-source approach. Otherwise, events will need to be mediated by higher-level systems in the estates "stack" such as the BIMS or FMS.
